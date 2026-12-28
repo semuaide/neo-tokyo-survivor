@@ -23,18 +23,29 @@ const PAL = [["#22e8ff", "#0b2a5a"], ["#ff4fd8", "#3a0a4a"], ["#ffc23a", "#4a1a0
 export function Cover({ b, locked, big }: { b: Book; locked?: boolean; big?: boolean }) {
   const [c1, c2] = PAL[b.id % PAL.length];
   const pat = b.id % 4;
+  const [failed, setFailed] = useState(false);
+  const photo = !locked && !failed;
   return (
-    <div className={"cover" + (locked ? " locked" : "") + (big ? " big" : "")} style={{ ["--c1" as string]: c1, ["--c2" as string]: c2 }}>
-      <svg className="cover-art" viewBox="0 0 100 140" preserveAspectRatio="xMidYMid slice" aria-hidden>
-        {pat === 0 && [10, 20, 30, 40].map((r) => <circle key={r} cx="50" cy="52" r={r} fill="none" stroke={c1} strokeOpacity={1 - r / 50} strokeWidth="1.5" />)}
-        {pat === 1 && Array.from({ length: 8 }, (_, i) => <path key={i} d={`M0 ${20 + i * 9} L50 ${8 + i * 9} L100 ${20 + i * 9}`} fill="none" stroke={c1} strokeOpacity={0.9 - i * 0.1} strokeWidth="1.5" />)}
-        {pat === 2 && Array.from({ length: 12 }, (_, i) => <rect key={i} x={8 + i * 7.2} y={80 - ((i * 37 + b.id * 13) % 50) - 10} width="4" height={((i * 37 + b.id * 13) % 50) + 10} fill={c1} fillOpacity="0.7" />)}
-        {pat === 3 && <><path d="M50 14 84 34v40L50 94 16 74V34z" fill="none" stroke={c1} strokeWidth="2" /><path d="M50 30 70 42v24L50 78 30 66V42z" fill={c1} fillOpacity="0.35" stroke={c1} /></>}
-        <path d="M0 0h18M0 0v18M100 140H82M100 140v-18" stroke={c1} strokeWidth="3" />
-      </svg>
-      <div className="cover-id">#{String(b.id).padStart(2, "0")}</div>
-      {locked ? <div className="cover-lock"><Icon n="lock" s={22} /><span>TERKUNCI</span></div> : (
-        <div className="cover-txt"><b>{b.title}</b><small>{b.author}</small></div>
+    <div className={"book-card" + (big ? " big" : "")}>
+      <div className={"cover" + (locked ? " locked" : "") + (photo ? " photo" : "")} style={{ ["--c1" as string]: c1, ["--c2" as string]: c2 }}>
+        {photo ? (
+          <img className="cover-img" src={"./covers/" + b.id + ".jpg"} alt={"Sampul " + b.title} loading="lazy" decoding="async" draggable={false} onError={() => setFailed(true)} />
+        ) : (
+          <svg className="cover-art" viewBox="0 0 100 140" preserveAspectRatio="xMidYMid slice" aria-hidden>
+            {pat === 0 && [10, 20, 30, 40].map((r) => <circle key={r} cx="50" cy="52" r={r} fill="none" stroke={c1} strokeOpacity={1 - r / 50} strokeWidth="1.5" />)}
+            {pat === 1 && Array.from({ length: 8 }, (_, i) => <path key={i} d={"M0 " + (20 + i * 9) + " L50 " + (8 + i * 9) + " L100 " + (20 + i * 9)} fill="none" stroke={c1} strokeOpacity={0.9 - i * 0.1} strokeWidth="1.5" />)}
+            {pat === 2 && Array.from({ length: 12 }, (_, i) => <rect key={i} x={8 + i * 7.2} y={80 - ((i * 37 + b.id * 13) % 50) - 10} width="4" height={((i * 37 + b.id * 13) % 50) + 10} fill={c1} fillOpacity="0.7" />)}
+            {pat === 3 && <><path d="M50 14 84 34v40L50 94 16 74V34z" fill="none" stroke={c1} strokeWidth="2" /><path d="M50 30 70 42v24L50 78 30 66V42z" fill={c1} fillOpacity="0.35" stroke={c1} /></>}
+            <path d="M0 0h18M0 0v18M100 140H82M100 140v-18" stroke={c1} strokeWidth="3" />
+          </svg>
+        )}
+        {!photo && <div className="cover-id">#{String(b.id).padStart(2, "0")}</div>}
+        {locked ? <div className="cover-lock"><Icon n="lock" s={22} /><span>TERKUNCI</span></div> : !photo ? (
+          <div className="cover-txt"><b>{b.title}</b><small>{b.author}</small></div>
+        ) : null}
+      </div>
+      {!locked && (
+        <div className="cover-cap"><b>{b.title}</b><small>{b.author}</small></div>
       )}
     </div>
   );

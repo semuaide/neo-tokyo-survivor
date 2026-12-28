@@ -5,7 +5,7 @@ import { Game, MODES, ModeId, RunStats } from "./game/game";
 import { UPGRADES, UpDef } from "./game/upgrades";
 import { sfx } from "./game/audio";
 import { Icon } from "./ui/icons";
-import { BOOKS, Book, Cover, Vault, loadUnlocked, saveUnlocked, unlockNext } from "./ui/books";
+import { BOOKS, Book, Cover, Reader, Vault, loadUnlocked, saveUnlocked, unlockNext } from "./ui/books";
 
 type Hud = ReturnType<Game["hud"]>;
 type Screen = "menu" | "play" | "end";
@@ -25,6 +25,7 @@ export default function App() {
   const [result, setResult] = useState<{ win: boolean; st: RunStats; books: Book[] } | null>(null);
   const [vault, setVault] = useState(false);
   const [fresh, setFresh] = useState<number[]>([]);
+  const [reading, setReading] = useState<Book | null>(null);
   const [joy, setJoy] = useState<{ x: number; y: number; dx: number; dy: number } | null>(null);
   const joyId = useRef<number | null>(null);
   const joyO = useRef({ x: 0, y: 0 });
@@ -69,16 +70,17 @@ export default function App() {
     sfx.unlock(); sfx.click();
     setResult(null); setCards(null); setPaused(false); setBanner(null); setFresh([]);
     const g = eng.current!.start(mode, {
-      levelUp: (c) => { setCards(c); setJoy(null); joyId.current = null; if (eng.current?.game) eng.current.game.input = { x: 0, z: 0 }; },
+      levelUp: () => { /* skill aktif otomatis; tidak ada modal, joystick tetap aktif */ },
       banner: (t, s, c) => setBanner({ t, s, c, k: performance.now() }),
       end: (win, st) => {
         let books: Book[] = [];
-        if (win) {
-          const n = st.core || st.combo >= 60 ? 4 : 3;
+        {
+          // Menang: 3-4 buku. Kalah: tetap dapat 1 buku hiburan.
+          const n = win ? (st.core || st.combo >= 60 ? 4 : 3) : 1;
           books = unlockNext(unlockedRef.current, n);
           const next = [...unlockedRef.current, ...books.map((b) => b.id)];
           saveUnlocked(next); setUnlocked(next); setFresh(books.map((b) => b.id));
-          sfx.fanfare();
+          if (win) sfx.fanfare();
         }
         setCards(null);
         setResult({ win, st, books });
@@ -97,7 +99,6 @@ export default function App() {
     return () => clearTimeout(t);
   }, [banner]);
 
-  const choose = (c: UpDef) => { setCards(null); eng.current?.game?.apply(c.id); };
 
   useEffect(() => {
     const sync = () => {
@@ -225,26 +226,6 @@ export default function App() {
         </div>
       )}
 
-      {cards && hud && (
-        <div className="lvl">
-          <div className="lvl-head"><small>SISTEM MENINGKAT</small><h2>NAIK LEVEL!</h2><p>Level {hud.level} · Pilih satu peningkatan siber</p></div>
-          <div className="cards">
-            {cards.map((c, i) => {
-              const cur = eng.current?.game?.ups[c.id] ?? 0;
-              return (
-                <button key={c.id} className="card" style={{ ["--c" as string]: c.color, animationDelay: i * 80 + "ms" }} onClick={() => choose(c)}>
-                  <div className="card-ic"><Icon n={c.icon} s={30} /></div>
-                  <div className="card-tx">
-                    <div className="card-row"><b>{c.name}</b><em>{cur === 0 ? "BARU" : `LV ${cur} → ${cur + 1}`}</em></div>
-                    <p>{c.desc}</p>
-                  </div>
-                </button>
-              );
-            })}
-          </div>
-        </div>
-      )}
-
       {paused && screen === "play" && (
         <div className="modal">
           <div className="panel">
@@ -274,7 +255,22 @@ export default function App() {
             <>
               <small className="end-k">SINYAL TERPUTUS</small>
               <h2 className="end-t">KAMU TUMBANG</h2>
-              <p className="end-s">Menangkan ronde untuk membuka Kapsul Data. Coba lagi!</p>
+              <p className="end-s">{result.books.length ? "Hadiah hiburan: 1 buku baru terbuka untukmu!" : "Semua 36 buku sudah kamu koleksi!"}</p>
+              {result.books.length > 0 && (
+                <div className="consolation">
+                  {result.books.map((b) => (
+                    <button key={b.id} className="consolation-card" onClick={() => { sfx.click(); setReading(b); }} aria-label={"Baca ringkasan " + b.title}>
+                      <Cover b={b} />
+                      <span className="consolation-info">
+                        <em>BUKU HIBURAN</em>
+                        <b>{b.title}</b>
+                        <small>{b.author}</small>
+                        <i>Ketuk untuk baca ringkasan &amp; kerangka bab →</i>
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              )}
             </>
           )}
           <div className="end-stats">
@@ -294,6 +290,7 @@ export default function App() {
       )}
 
       {vault && <Vault unlocked={unlocked} fresh={fresh} onClose={() => { setVault(false); if (screen === "end") toMenu(); }} />}
+      {reading && <Reader b={reading} onClose={() => setReading(null)} />}
     </div>
   );
 }

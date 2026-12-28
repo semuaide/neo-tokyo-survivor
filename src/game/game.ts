@@ -297,9 +297,23 @@ export class Game {
     sfx.level();
     this.fx.ring(this.px, this.pz, C.gold, 0.5, 5, 0.5);
     this.parts.burst(this.px, 1.2, this.pz, C.gold, 40, 7, 0.7);
-    if (this.autoPick) { this.apply(pick(cards).id); return; }
-    this.choosing = true;
-    this.hooks.levelUp(cards);
+    // Skill naik otomatis: permainan tidak pernah dijeda oleh pop-up level.
+    if (!cards.length) return;
+    const chosen = this.pickAuto(cards);
+    this.apply(chosen.id);
+    this.hooks.banner("⚡ LEVEL " + this.level + " · " + chosen.name.toUpperCase(), "LV " + this.ups[chosen.id] + " AKTIF OTOMATIS", chosen.color);
+  }
+
+  pickAuto(cards: UpDef[]): UpDef {
+    if (this.hp < this.maxHp * 0.55) {
+      const heal = cards.find((c) => c.id === "shield");
+      if (heal) return heal;
+    }
+    const fresh = cards.filter((c) => this.ups[c.id] === 0 && c.id !== "shield");
+    const rest = cards.filter((c) => c.id !== "shield");
+    const pool = fresh.length ? fresh : rest.length ? rest : cards;
+    const low = Math.min(...pool.map((c) => this.ups[c.id]));
+    return pick(pool.filter((c) => this.ups[c.id] === low));
   }
 
   apply(id: UpId) {

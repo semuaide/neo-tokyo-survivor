@@ -204,3 +204,29 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 @media (min-width: 700px) { .shelf { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); } .logo span { font-size: 48px; } .logo b { font-size: 56px; } }
 
 .stats .lv { color: #b8ff7a; }
+
+/* real book covers */
+.book-card { display: flex; flex-direction: column; gap: 5px; width: 100%; min-width: 0; }
+.cover.photo { background: #07041a; border: 1.5px solid color-mix(in srgb, var(--c1) 75%, #fff 10%); box-shadow: 0 0 10px color-mix(in srgb, var(--c1) 55%, transparent), 0 0 22px color-mix(in srgb, var(--c1) 25%, transparent), inset 0 0 0 1px rgba(255,255,255,.12); }
+.cover.photo::after { display: none; }
+.cover-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.cover-cap { min-width: 0; padding: 0 1px; text-align: left; }
+.cover-cap b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font: 700 11px/1.2 "Chakra Petch"; color: #fff; }
+.cover-cap small { display: block; margin-top: 1px; font-size: 9px; line-height: 1.2; color: #9fefff; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.reader-head .book-card { width: 92px; flex: none; }
+.reader-head .cover-cap { display: none; }
+.reveal .cover-cap b { font-size: 10px; }
+
+.consolation { width: 100%; max-width: 420px; margin: 2px 0 4px; }
+.consolation-card { width: 100%; display: flex; gap: 14px; align-items: center; text-align: left; padding: 10px 12px; border-radius: 16px; background: linear-gradient(120deg, rgba(255,194,58,.16), rgba(14,8,36,.92)); border: 1.5px solid rgba(255,194,58,.65); box-shadow: 0 0 18px rgba(255,194,58,.28); animation: flip .5s .2s both; }
+.consolation-card:active { transform: scale(.98); }
+.consolation-card .book-card { width: 84px; flex: none; }
+.consolation-card .cover-cap { display: none; }
+.consolation-info { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.consolation-info em { font: 700 10px "Chakra Petch"; font-style: normal; letter-spacing: .18em; color: var(--gd); }
+.consolation-info b { font: 700 17px/1.2 "Chakra Petch"; color: #fff; }
+.consolation-info small { font-size: 12px; color: #c8cce8; font-weight: 600; }
+.consolation-info i { margin-top: 4px; font-size: 11.5px; font-style: normal; color: #9fefff; font-weight: 600; }
+.end.lose { overflow-y: auto; justify-content: flex-start; padding-top: max(28px, env(safe-area-inset-top)); }
+.end.lose > * { flex: none; }
+.reader-wrap { z-index: 8; }
