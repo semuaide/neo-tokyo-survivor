@@ -1,1406 +1,1016 @@
 [
- {
-  "id": 1,
-  "title": "Atomic Habits",
-  "author": "James Clear",
-  "category": "Pengembangan Diri",
-  "summary": "Perubahan besar jarang datang dari satu keputusan dramatis. Buku ini menunjukkan cara merancang kebiasaan kecil yang, bila diulang setiap hari, perlahan mengubah hasil hidup dan cara kita memandang diri sendiri.",
-  "chapters": [
-   {
-    "title": "Kekuatan perbaikan 1%",
-    "summary": "Kemajuan kecil tampak tidak berarti di awal, tetapi efeknya menumpuk seperti bunga majemuk. Hasil yang terlihat hari ini sebenarnya adalah jejak kebiasaan masa lalu.",
-    "takeaway": "Fokus pada sistem harian, bukan hanya pada target."
-   },
-   {
-    "title": "Kebiasaan membentuk identitas",
-    "summary": "Perubahan paling awet terjadi saat kita mengubah keyakinan tentang siapa diri kita. Setiap tindakan kecil menjadi suara bagi identitas yang ingin dibangun.",
-    "takeaway": "Putuskan tipe orang yang ingin kamu jadi, lalu buktikan lewat tindakan kecil."
-   },
-   {
-    "title": "Empat langkah siklus kebiasaan",
-    "summary": "Setiap kebiasaan berjalan dari isyarat, keinginan, respons, hingga imbalan. Jika salah satu langkah hilang, kebiasaan itu melemah.",
-    "takeaway": "Kenali pemicu sebelum mencoba mengubah perilaku."
-   },
-   {
-    "title": "Buat terlihat dan menarik",
-    "summary": "Isyarat yang jelas dan kebiasaan yang dipasangkan dengan hal menyenangkan lebih mudah dijalankan. Lingkungan sering lebih kuat daripada niat.",
-    "takeaway": "Tata ruangan agar pilihan baik langsung terlihat."
-   },
-   {
-    "title": "Buat mudah dan memuaskan",
-    "summary": "Mengurangi hambatan dan memberi imbalan segera membuat kebiasaan baru bertahan. Aturan dua menit membantu memulai tanpa terasa berat.",
-    "takeaway": "Mulai dari versi paling kecil, lalu tingkatkan perlahan."
-   },
-   {
-    "title": "Menjaga momentum",
-    "summary": "Setelah terbentuk, kebiasaan perlu tantangan yang pas dan evaluasi berkala agar tidak membosankan atau berhenti berkembang.",
-    "takeaway": "Jangan bolong dua hari berturut-turut."
-   }
-  ]
- },
- {
-  "id": 2,
-  "title": "Sapiens",
-  "author": "Yuval Noah Harari",
-  "category": "Dunia & Budaya",
-  "summary": "Kisah panjang umat manusia dari hewan yang biasa-biasa saja menjadi penguasa planet. Buku ini menelusuri revolusi yang membentuk cara kita berpikir, bertani, bekerja sama, dan menatap masa depan.",
-  "chapters": [
-   {
-    "title": "Revolusi kognitif",
-    "summary": "Kemampuan membayangkan hal yang tidak ada secara fisik memungkinkan manusia bekerja sama dalam jumlah besar lewat cerita bersama.",
-    "takeaway": "Banyak tatanan sosial berdiri di atas keyakinan yang disepakati bersama."
-   },
-   {
-    "title": "Revolusi pertanian",
-    "summary": "Bercocok tanam memperbanyak jumlah manusia, tetapi bagi banyak individu justru membawa kerja lebih berat dan pola makan yang lebih sempit.",
-    "takeaway": "Kemajuan kelompok tidak selalu berarti kenyamanan tiap orang."
-   },
-   {
-    "title": "Penyatuan umat manusia",
-    "summary": "Uang, kekaisaran, dan agama menjadi perekat yang menyatukan kelompok-kelompok asing ke dalam satu dunia yang saling terhubung.",
-    "takeaway": "Kepercayaan bersama adalah fondasi kerja sama lintas budaya."
-   },
-   {
-    "title": "Revolusi sains",
-    "summary": "Kesediaan mengakui ketidaktahuan mendorong pengamatan, eksperimen, dan lonjakan teknologi yang mengubah dunia modern.",
-    "takeaway": "Mengakui belum tahu adalah awal dari penemuan."
-   },
-   {
-    "title": "Apakah kita lebih bahagia?",
-    "summary": "Pertumbuhan kekuasaan dan kekayaan tidak otomatis membuat manusia lebih puas. Kebahagiaan sangat dipengaruhi harapan dan makna.",
-    "takeaway": "Nilai kemajuan juga dari kualitas hidup, bukan hanya dari produksi."
-   },
-   {
-    "title": "Masa depan manusia",
-    "summary": "Teknologi mulai memungkinkan manusia mengubah tubuh dan pikirannya sendiri, sehingga pertanyaan tentang arah kita menjadi semakin mendesak.",
-    "takeaway": "Kekuatan besar menuntut kebijaksanaan yang sepadan."
-   }
-  ]
- },
- {
-  "id": 3,
-  "title": "Thinking, Fast and Slow",
-  "author": "Daniel Kahneman",
-  "category": "Pikiran & Perilaku",
-  "summary": "Penjelasan tentang dua cara pikiran bekerja dan berbagai kekeliruan yang sering kita lakukan tanpa sadar. Buku ini membantu kita lebih waspada saat menilai, memutuskan, dan mengingat.",
-  "chapters": [
-   {
-    "title": "Sistem cepat dan sistem lambat",
-    "summary": "Sistem 1 bekerja otomatis dan intuitif, sedangkan Sistem 2 lambat dan membutuhkan usaha. Sebagian besar keputusan sehari-hari diambil oleh yang pertama.",
-    "takeaway": "Libatkan pikiran lambat saat taruhannya besar."
-   },
-   {
-    "title": "Jalan pintas mental",
-    "summary": "Kita sering menilai berdasarkan contoh yang mudah diingat atau angka pertama yang kita dengar. Jalan pintas ini hemat tenaga, tetapi bisa menyesatkan.",
-    "takeaway": "Periksa apakah penilaianmu terpengaruh angka atau cerita awal."
-   },
-   {
-    "title": "Terlalu percaya diri",
-    "summary": "Pikiran menyusun cerita yang rapi dari informasi terbatas, lalu merasa yakin. Keahlian pun bisa keliru di bidang yang sulit diprediksi.",
-    "takeaway": "Bandingkan rencanamu dengan hasil nyata orang lain sebelumnya."
-   },
-   {
-    "title": "Teori prospek",
-    "summary": "Kerugian terasa lebih menyakitkan daripada keuntungan yang sama besarnya. Cara sebuah pilihan dibingkai dapat mengubah keputusan.",
-    "takeaway": "Lihat pilihan dari beberapa sudut sebelum memutuskan."
-   },
-   {
-    "title": "Diri yang mengalami dan yang mengingat",
-    "summary": "Ingatan tentang suatu pengalaman lebih dipengaruhi puncak dan akhirnya daripada lamanya pengalaman itu.",
-    "takeaway": "Perhatikan bagaimana sebuah pengalaman berakhir."
-   },
-   {
-    "title": "Hidup bersama bias",
-    "summary": "Bias tidak bisa dihapus sepenuhnya, tetapi organisasi dan kebiasaan berpikir dapat mengurangi dampaknya.",
-    "takeaway": "Minta sudut pandang orang lain untuk keputusan penting."
-   }
-  ]
- },
- {
-  "id": 4,
-  "title": "The Psychology of Money",
-  "author": "Morgan Housel",
-  "category": "Kekayaan & Keuangan",
-  "summary": "Keuangan pribadi lebih banyak soal perilaku daripada rumus. Buku ini membahas bagaimana pengalaman, keberuntungan, kesabaran, dan rasa cukup membentuk nasib keuangan seseorang.",
-  "chapters": [
-   {
-    "title": "Setiap orang punya cerita",
-    "summary": "Keputusan keuangan orang lain yang tampak aneh sering masuk akal jika dilihat dari pengalaman hidup mereka sendiri.",
-    "takeaway": "Pahami pengalaman yang membentuk sikapmu terhadap uang."
-   },
-   {
-    "title": "Keberuntungan dan risiko",
-    "summary": "Keberhasilan dan kegagalan selalu dipengaruhi faktor di luar kendali. Keduanya adalah dua sisi dari ketidakpastian yang sama.",
-    "takeaway": "Jangan terlalu cepat menghakimi hasil satu orang."
-   },
-   {
-    "title": "Rasa cukup",
-    "summary": "Jika garis finis terus digeser, orang bisa mempertaruhkan hal yang mereka butuhkan demi hal yang tidak mereka butuhkan.",
-    "takeaway": "Tentukan apa arti cukup bagimu."
-   },
-   {
-    "title": "Kekuatan waktu",
-    "summary": "Pertumbuhan majemuk membutuhkan waktu yang panjang. Bertahan lebih lama sering lebih penting daripada mengejar hasil tertinggi.",
-    "takeaway": "Mulai lebih awal dan beri waktu bekerja."
-   },
-   {
-    "title": "Menjadi kaya dan tetap kaya",
-    "summary": "Membangun kekayaan butuh keberanian, sedangkan menjaganya butuh kerendahan hati dan ruang aman.",
-    "takeaway": "Sisakan cadangan untuk kejutan yang tak terduga."
-   },
-   {
-    "title": "Kekayaan yang tak terlihat",
-    "summary": "Kekayaan sejati adalah uang yang tidak dibelanjakan. Nilai terbesarnya adalah kendali atas waktu sendiri.",
-    "takeaway": "Gunakan uang untuk membeli kebebasan, bukan sekadar kesan."
-   }
-  ]
- },
- {
-  "id": 5,
-  "title": "Rich Dad Poor Dad",
-  "author": "Robert T. Kiyosaki",
-  "category": "Kekayaan & Keuangan",
-  "summary": "Dua sosok ayah dengan pandangan berbeda tentang uang menjadi pintu masuk untuk memahami aset, utang, dan cara berpikir tentang penghasilan.",
-  "chapters": [
-   {
-    "title": "Dua cara pandang",
-    "summary": "Satu ayah mengutamakan pekerjaan aman, yang lain mengutamakan kepemilikan aset. Perbedaan ini membentuk nasihat keuangan yang bertolak belakang.",
-    "takeaway": "Sadari keyakinan tentang uang yang kamu warisi."
-   },
-   {
-    "title": "Jangan hanya bekerja untuk uang",
-    "summary": "Rasa takut dan keinginan sering menjebak orang dalam lingkaran gaji dan pengeluaran.",
-    "takeaway": "Kenali emosi yang mendorong keputusan keuanganmu."
-   },
-   {
-    "title": "Literasi keuangan",
-    "summary": "Aset memasukkan uang ke kantong, sedangkan liabilitas mengeluarkannya. Memahami laporan sederhana membantu melihat arah keuangan.",
-    "takeaway": "Catat arus kas dan bedakan aset dari liabilitas."
-   },
-   {
-    "title": "Urus bisnis sendiri",
-    "summary": "Selain pekerjaan utama, membangun aset pribadi menjadi cara memperkuat posisi keuangan.",
-    "takeaway": "Sisihkan sebagian penghasilan untuk membangun aset."
-   },
-   {
-    "title": "Bekerja untuk belajar",
-    "summary": "Keterampilan menjual, berkomunikasi, dan mengelola orang sering lebih berharga dalam jangka panjang daripada gaji awal.",
-    "takeaway": "Pilih pengalaman yang menambah kemampuanmu."
-   },
-   {
-    "title": "Keluar dari lingkaran",
-    "summary": "Mengatasi rasa takut, sinisme, dan kebiasaan menunda menjadi langkah untuk mulai bertindak.",
-    "takeaway": "Mulai dari langkah kecil yang terukur."
-   }
-  ]
- },
- {
-  "id": 6,
-  "title": "The 7 Habits of Highly Effective People",
-  "author": "Stephen R. Covey",
-  "category": "Pengembangan Diri",
-  "summary": "Kerangka pengembangan karakter yang bergerak dari kemandirian menuju kerja sama. Efektivitas dipandang tumbuh dari prinsip dan kebiasaan, bukan dari trik sesaat.",
-  "chapters": [
-   {
-    "title": "Jadilah proaktif",
-    "summary": "Kita selalu punya ruang untuk memilih respons. Energi sebaiknya diarahkan pada hal yang bisa kita pengaruhi.",
-    "takeaway": "Perluas lingkaran pengaruh lewat tindakan nyata."
-   },
-   {
-    "title": "Mulai dengan tujuan akhir",
-    "summary": "Menentukan arah dan nilai hidup membantu setiap keputusan harian selaras dengan apa yang penting.",
-    "takeaway": "Tuliskan misi pribadi yang sederhana."
-   },
-   {
-    "title": "Dahulukan yang utama",
-    "summary": "Hal penting yang tidak mendesak sering terabaikan, padahal di situlah pertumbuhan terjadi.",
-    "takeaway": "Jadwalkan prioritas sebelum kesibukan datang."
-   },
-   {
-    "title": "Berpikir menang-menang",
-    "summary": "Hubungan yang sehat mencari solusi yang menguntungkan kedua pihak, bukan mengalahkan satu sama lain.",
-    "takeaway": "Cari pilihan ketiga yang menguntungkan bersama."
-   },
-   {
-    "title": "Pahami dulu, baru dipahami",
-    "summary": "Mendengarkan dengan sungguh-sungguh membangun kepercayaan dan membuka jalan untuk menyampaikan gagasan.",
-    "takeaway": "Dengarkan untuk memahami, bukan untuk membalas."
-   },
-   {
-    "title": "Sinergi dan mengasah gergaji",
-    "summary": "Perbedaan dapat menghasilkan solusi yang lebih baik. Pembaruan diri secara fisik, mental, sosial, dan batin menjaga kemampuan tetap tajam.",
-    "takeaway": "Rawat dirimu agar tetap mampu memberi."
-   }
-  ]
- },
- {
-  "id": 7,
-  "title": "How to Win Friends and Influence People",
-  "author": "Dale Carnegie",
-  "category": "Komunikasi",
-  "summary": "Panduan klasik tentang berhubungan dengan orang lain. Intinya adalah ketertarikan yang tulus, penghargaan, dan kemampuan melihat dari sudut pandang lawan bicara.",
-  "chapters": [
-   {
-    "title": "Hindari kritik, beri apresiasi",
-    "summary": "Kritik sering membuat orang membela diri. Penghargaan yang tulus dan memahami keinginan orang lain jauh lebih menggerakkan.",
-    "takeaway": "Bicarakan apa yang penting bagi lawan bicaramu."
-   },
-   {
-    "title": "Tertarik pada orang lain",
-    "summary": "Perhatian yang sungguh-sungguh, senyum, dan mengingat nama membuat orang merasa dihargai.",
-    "takeaway": "Tunjukkan minat yang nyata pada orang di depanmu."
-   },
-   {
-    "title": "Jadilah pendengar",
-    "summary": "Orang senang berbicara tentang dirinya. Mendengarkan dan membuat mereka merasa penting mempererat hubungan.",
-    "takeaway": "Ajukan pertanyaan dan biarkan orang lain bercerita."
-   },
-   {
-    "title": "Hindari perdebatan",
-    "summary": "Memenangkan argumen sering berarti kehilangan simpati. Mengakui kesalahan dan memulai dengan ramah membuka pikiran.",
-    "takeaway": "Cari titik kesepakatan lebih dulu."
-   },
-   {
-    "title": "Ajak orang ikut memiliki gagasan",
-    "summary": "Orang lebih bersemangat menjalankan gagasan yang terasa milik mereka sendiri.",
-    "takeaway": "Libatkan orang lain dalam menyusun solusi."
-   },
-   {
-    "title": "Memimpin tanpa menyinggung",
-    "summary": "Pujian yang jujur, teguran yang halus, dan menjaga harga diri orang lain membuat perubahan lebih mudah diterima.",
-    "takeaway": "Dorong perbaikan dengan kepercayaan, bukan rasa malu."
-   }
-  ]
- },
- {
-  "id": 8,
-  "title": "The Subtle Art of Not Giving a F*ck",
-  "author": "Mark Manson",
-  "category": "Pengembangan Diri",
-  "summary": "Ajakan untuk berhenti mengejar kebahagiaan tanpa henti dan memilih dengan sadar hal-hal yang layak diperjuangkan. Hidup yang baik justru tumbuh dari nilai yang sehat.",
-  "chapters": [
-   {
-    "title": "Pilih yang layak dipedulikan",
-    "summary": "Perhatian kita terbatas. Mempedulikan segala hal hanya membuat lelah dan cemas.",
-    "takeaway": "Simpan energimu untuk hal yang benar-benar penting."
-   },
-   {
-    "title": "Masalah adalah bagian dari hidup",
-    "summary": "Kebahagiaan muncul dari menyelesaikan masalah, bukan dari hidup tanpa masalah.",
-    "takeaway": "Pilih masalah yang rela kamu hadapi."
-   },
-   {
-    "title": "Kamu tidak selalu istimewa",
-    "summary": "Menerima bahwa kita orang biasa membebaskan dari tekanan untuk selalu luar biasa.",
-    "takeaway": "Nikmati proses tanpa menuntut pengakuan terus-menerus."
-   },
-   {
-    "title": "Nilai yang baik dan buruk",
-    "summary": "Nilai yang baik berpijak pada kenyataan dan bisa dikendalikan sendiri, seperti kejujuran dan belajar.",
-    "takeaway": "Ukur dirimu dengan hal yang ada dalam kendalimu."
-   },
-   {
-    "title": "Tanggung jawab dan keraguan",
-    "summary": "Kita bertanggung jawab atas cara merespons keadaan, dan keyakinan kita sering keliru.",
-    "takeaway": "Berani mengakui salah dan terus mencoba."
-   },
-   {
-    "title": "Batas dan kematian",
-    "summary": "Komitmen yang jelas memberi kedalaman, sementara kesadaran akan kematian membantu menata prioritas.",
-    "takeaway": "Katakan tidak pada hal yang mengalihkan dari nilaimu."
-   }
-  ]
- },
- {
-  "id": 9,
-  "title": "Deep Work",
-  "author": "Cal Newport",
-  "category": "Performa Tinggi",
-  "summary": "Kemampuan fokus tanpa gangguan pada pekerjaan yang menuntut pikiran semakin langka dan semakin berharga. Buku ini memberi cara melatih dan melindunginya.",
-  "chapters": [
-   {
-    "title": "Apa itu kerja mendalam",
-    "summary": "Kerja mendalam adalah fokus penuh pada tugas yang sulit. Lawannya adalah kerja dangkal yang mudah terganggu.",
-    "takeaway": "Bedakan pekerjaan yang menciptakan nilai dari sekadar sibuk."
-   },
-   {
-    "title": "Mengapa fokus makin langka",
-    "summary": "Kebiasaan selalu terhubung dan ukuran kesibukan yang keliru mengikis waktu untuk berpikir.",
-    "takeaway": "Lindungi blok waktu tanpa gangguan."
-   },
-   {
-    "title": "Bangun ritual fokus",
-    "summary": "Jadwal tetap, tempat khusus, dan aturan yang jelas membuat fokus lebih mudah dimulai.",
-    "takeaway": "Tentukan kapan dan di mana kamu akan bekerja mendalam."
-   },
-   {
-    "title": "Terima rasa bosan",
-    "summary": "Jika setiap jeda diisi ponsel, otak terbiasa mencari gangguan. Melatih jeda tanpa layar memperkuat perhatian.",
-    "takeaway": "Batasi penggunaan media sosial secara sadar."
-   },
-   {
-    "title": "Kurangi kerja dangkal",
-    "summary": "Membatasi rapat, surel, dan tugas remeh memberi ruang bagi pekerjaan utama.",
-    "takeaway": "Tetapkan batas waktu untuk pekerjaan administratif."
-   },
-   {
-    "title": "Akhiri hari dengan jelas",
-    "summary": "Ritual penutup membantu pikiran beristirahat sehingga esok hari bisa fokus kembali.",
-    "takeaway": "Tutup pekerjaan dengan mencatat langkah berikutnya."
-   }
-  ]
- },
- {
-  "id": 10,
-  "title": "Educated",
-  "author": "Tara Westover",
-  "category": "Biografi & Memoar",
-  "summary": "Memoar seorang perempuan yang tumbuh terisolasi di pegunungan tanpa sekolah formal, lalu menemukan jalannya sendiri lewat pendidikan.",
-  "chapters": [
-   {
-    "title": "Masa kecil di Buck's Peak",
-    "summary": "Tara dibesarkan dalam keluarga yang curiga pada pemerintah, sekolah, dan rumah sakit. Dunianya dibentuk oleh keyakinan sang ayah.",
-    "takeaway": "Lingkungan awal sangat membentuk cara kita melihat dunia."
-   },
-   {
-    "title": "Retakan pertama",
-    "summary": "Kepergian kakaknya untuk kuliah menunjukkan bahwa ada jalan lain di luar gunung itu.",
-    "takeaway": "Satu contoh keberanian bisa membuka kemungkinan baru."
-   },
-   {
-    "title": "Kekerasan di rumah",
-    "summary": "Perlakuan kasar dari kakaknya membuat Tara meragukan ingatannya sendiri.",
-    "takeaway": "Percaya pada pengalamanmu adalah langkah penting."
-   },
-   {
-    "title": "Memasuki dunia kampus",
-    "summary": "Di universitas, Tara menyadari betapa banyak hal yang tidak ia ketahui dan mulai belajar dari awal.",
-    "takeaway": "Ketidaktahuan bisa diatasi dengan kemauan belajar."
-   },
-   {
-    "title": "Menemukan suara sendiri",
-    "summary": "Studi lanjutan di Cambridge memberinya jarak untuk meninjau ulang masa lalu dan keluarganya.",
-    "takeaway": "Pendidikan memberi alat untuk berpikir mandiri."
-   },
-   {
-    "title": "Memilih diri sendiri",
-    "summary": "Mempertahankan pandangan sendiri berarti menanggung jarak dari keluarga. Pendidikan menjadi proses membentuk diri.",
-    "takeaway": "Pertumbuhan kadang menuntut pilihan yang berat."
-   }
-  ]
- },
- {
-  "id": 11,
-  "title": "The Alchemist",
-  "author": "Paulo Coelho",
-  "category": "Cerita Bermakna",
-  "summary": "Kisah Santiago, seorang gembala muda yang mengikuti mimpi tentang harta karun dan belajar membaca tanda-tanda di sepanjang perjalanan.",
-  "chapters": [
-   {
-    "title": "Mimpi yang berulang",
-    "summary": "Santiago bermimpi tentang harta di dekat piramida Mesir. Seorang raja tua mendorongnya mengejar takdir pribadinya.",
-    "takeaway": "Dengarkan keinginan terdalam yang terus kembali."
-   },
-   {
-    "title": "Kehilangan di awal perjalanan",
-    "summary": "Di Afrika, uang Santiago dicuri. Ia bekerja di toko kristal dan belajar bangkit dari kegagalan.",
-    "takeaway": "Kegagalan bisa menjadi bagian dari perjalanan."
-   },
-   {
-    "title": "Menyeberangi gurun",
-    "summary": "Di tengah gurun, Santiago belajar memperhatikan alam dan bertemu cinta serta seorang alkemis.",
-    "takeaway": "Perhatian pada sekitar membuka pelajaran yang tersembunyi."
-   },
-   {
-    "title": "Ujian keberanian",
-    "summary": "Santiago harus menghadapi rasa takut dan membuktikan bahwa ia memahami bahasa dunia.",
-    "takeaway": "Rasa takut sering lebih besar daripada rintangannya."
-   },
-   {
-    "title": "Harta yang tak terduga",
-    "summary": "Harta yang dicari ternyata berada dekat dengan tempat ia memulai, tetapi perjalananlah yang membuatnya mampu menemukannya.",
-    "takeaway": "Nilai sebuah tujuan juga terletak pada prosesnya."
-   },
-   {
-    "title": "Takdir pribadi",
-    "summary": "Cerita ini mengajak pembaca mengejar panggilan hidup dengan keberanian dan kepekaan.",
-    "takeaway": "Mulailah melangkah meski jalannya belum jelas."
-   }
-  ]
- },
- {
-  "id": 12,
-  "title": "Ikigai",
-  "author": "Héctor García & Francesc Miralles",
-  "category": "Kebijaksanaan",
-  "summary": "Ikigai adalah alasan untuk bangun di pagi hari. Buku ini mengamati kehidupan para lansia di Okinawa dan merangkum kebiasaan yang membuat hidup terasa bermakna.",
-  "chapters": [
-   {
-    "title": "Desa tanpa pensiun",
-    "summary": "Warga Ogimi tetap aktif dan merasa dibutuhkan hingga usia lanjut. Mereka tidak mengenal konsep berhenti berkarya.",
-    "takeaway": "Tetap punya kegiatan yang membuatmu merasa berguna."
-   },
-   {
-    "title": "Makna ikigai",
-    "summary": "Ikigai berada di pertemuan antara yang disukai, yang dikuasai, yang dibutuhkan, dan yang menopang hidup.",
-    "takeaway": "Cari titik temu antara minat dan kontribusi."
-   },
-   {
-    "title": "Makan secukupnya",
-    "summary": "Kebiasaan berhenti makan sebelum kenyang dan pola makan sederhana dikaitkan dengan umur panjang.",
-    "takeaway": "Makan dengan sadar dan tidak berlebihan."
-   },
-   {
-    "title": "Komunitas dan gerak alami",
-    "summary": "Lingkaran pertemanan seumur hidup dan aktivitas fisik sehari-hari menjaga tubuh serta hati.",
-    "takeaway": "Rawat hubungan dan bergeraklah setiap hari."
-   },
-   {
-    "title": "Mengalir dalam kegiatan",
-    "summary": "Fokus penuh pada kegiatan yang menantang namun terjangkau memberi rasa puas yang dalam.",
-    "takeaway": "Kerjakan satu hal dengan perhatian utuh."
-   },
-   {
-    "title": "Ketangguhan",
-    "summary": "Menerima perubahan dan tetap tenang di tengah kesulitan membantu hidup tetap ringan.",
-    "takeaway": "Latih ketenangan saat rencana berubah."
-   }
-  ]
- },
- {
-  "id": 13,
-  "title": "Can't Hurt Me",
-  "author": "David Goggins",
-  "category": "Performa Tinggi",
-  "summary": "Kisah seorang pria yang bangkit dari masa kecil yang berat dan membentuk ketahanan mental lewat disiplin ekstrem.",
-  "chapters": [
-   {
-    "title": "Masa lalu yang berat",
-    "summary": "Goggins tumbuh di tengah kekerasan dan kesulitan belajar. Ia memutuskan bahwa masa lalu tidak harus menentukan masa depan.",
-    "takeaway": "Masa lalu menjelaskan, tetapi tidak harus mengurung."
-   },
-   {
-    "title": "Cermin kejujuran",
-    "summary": "Menghadapi diri sendiri secara jujur adalah awal perubahan. Ia menuliskan kekurangan dan target di depan cermin.",
-    "takeaway": "Jujurlah pada dirimu tentang posisi saat ini."
-   },
-   {
-    "title": "Aturan 40 persen",
-    "summary": "Saat merasa sudah habis tenaga, sering kali masih ada cadangan yang belum dipakai.",
-    "takeaway": "Jangan langsung berhenti pada rasa lelah pertama."
-   },
-   {
-    "title": "Toples kenangan",
-    "summary": "Mengingat keberhasilan masa lalu menjadi bahan bakar ketika tantangan terasa berat.",
-    "takeaway": "Simpan daftar kemenangan kecilmu."
-   },
-   {
-    "title": "Mengeraskan mental",
-    "summary": "Melakukan hal sulit secara rutin melatih pikiran agar tidak mudah menyerah.",
-    "takeaway": "Latih diri dengan tantangan kecil yang konsisten."
-   },
-   {
-    "title": "Mengambil alih keraguan",
-    "summary": "Keraguan orang lain dapat diubah menjadi dorongan untuk membuktikan kemampuan.",
-    "takeaway": "Jadikan keraguan sebagai bahan bakar, bukan penghalang."
-   }
-  ]
- },
- {
-  "id": 14,
-  "title": "Zero to One",
-  "author": "Peter Thiel",
-  "category": "Bisnis & Kepemimpinan",
-  "summary": "Pandangan tentang membangun sesuatu yang benar-benar baru. Kemajuan sejati datang dari menciptakan hal yang belum ada, bukan sekadar meniru.",
-  "chapters": [
-   {
-    "title": "Dari nol ke satu",
-    "summary": "Menyalin yang sudah ada memperluas dunia secara horizontal. Menciptakan hal baru membawa lompatan vertikal.",
-    "takeaway": "Cari cara baru, bukan hanya versi yang sedikit lebih baik."
-   },
-   {
-    "title": "Persaingan dan monopoli",
-    "summary": "Persaingan ketat menggerus keuntungan, sedangkan perusahaan yang unik punya ruang untuk berinovasi jangka panjang.",
-    "takeaway": "Bangun keunggulan yang sulit ditiru."
-   },
-   {
-    "title": "Ciri bisnis yang tahan lama",
-    "summary": "Teknologi unggul, efek jaringan, skala ekonomi, dan merek yang kuat menjaga posisi sebuah bisnis.",
-    "takeaway": "Perkuat setidaknya satu keunggulan inti."
-   },
-   {
-    "title": "Mulai dari pasar kecil",
-    "summary": "Menguasai ceruk kecil lebih dulu lalu meluas lebih realistis daripada menyerang pasar besar sejak awal.",
-    "takeaway": "Kuasai satu kelompok pelanggan dengan sangat baik."
-   },
-   {
-    "title": "Berpikir mandiri",
-    "summary": "Kemajuan sering lahir dari keyakinan yang benar tetapi jarang disetujui orang lain.",
-    "takeaway": "Berani menguji gagasan yang tidak populer."
-   },
-   {
-    "title": "Fondasi dan pertanyaan kunci",
-    "summary": "Tim pendiri, waktu, distribusi, dan rencana jangka panjang menentukan apakah sebuah usaha bertahan.",
-    "takeaway": "Pastikan fondasi dan cara menjangkau pelanggan sudah jelas."
-   }
-  ]
- },
- {
-  "id": 15,
-  "title": "Man's Search for Meaning",
-  "author": "Viktor E. Frankl",
-  "category": "Cerita Bermakna",
-  "summary": "Kesaksian seorang psikiater yang selamat dari kamp konsentrasi dan menemukan bahwa makna hidup dapat menopang manusia bahkan dalam penderitaan terdalam.",
-  "chapters": [
-   {
-    "title": "Kehidupan di kamp",
-    "summary": "Frankl mengamati bagaimana para tahanan melewati fase syok, mati rasa, lalu kebingungan setelah bebas.",
-    "takeaway": "Penderitaan mengubah cara manusia merasakan dunia."
-   },
-   {
-    "title": "Kebebasan terakhir",
-    "summary": "Meski hampir segalanya dirampas, manusia masih dapat memilih sikapnya terhadap keadaan.",
-    "takeaway": "Sikapmu adalah kebebasan yang tetap kamu miliki."
-   },
-   {
-    "title": "Mengapa sebagian bertahan",
-    "summary": "Harapan akan masa depan dan tujuan yang ingin diselesaikan membantu sebagian orang bertahan.",
-    "takeaway": "Pegang satu alasan untuk terus melangkah."
-   },
-   {
-    "title": "Tiga jalan menuju makna",
-    "summary": "Makna dapat ditemukan lewat karya, cinta, dan sikap terhadap penderitaan yang tak terhindarkan.",
-    "takeaway": "Cari makna dalam tindakan, hubungan, dan keberanian."
-   },
-   {
-    "title": "Logoterapi",
-    "summary": "Pendekatan terapi ini menempatkan pencarian makna sebagai dorongan utama manusia.",
-    "takeaway": "Arahkan perhatian pada tujuan di luar diri sendiri."
-   },
-   {
-    "title": "Pertanyaan yang dibalik",
-    "summary": "Alih-alih bertanya apa yang kita harapkan dari hidup, kita diajak menjawab apa yang hidup harapkan dari kita.",
-    "takeaway": "Tanggapi setiap keadaan dengan tanggung jawab."
-   }
-  ]
- },
- {
-  "id": 16,
-  "title": "1984",
-  "author": "George Orwell",
-  "category": "Cerita Bermakna",
-  "summary": "Novel distopia tentang negara totaliter yang mengawasi warganya, mengubah sejarah, dan mengendalikan bahasa serta pikiran.",
-  "chapters": [
-   {
-    "title": "Dunia yang diawasi",
-    "summary": "Winston Smith hidup di bawah pengawasan Partai dan sosok Big Brother. Layar pengawas hadir di mana-mana.",
-    "takeaway": "Kebebasan berpikir rapuh ketika pengawasan tanpa batas."
-   },
-   {
-    "title": "Mengubah kebenaran",
-    "summary": "Winston bekerja menulis ulang berita lama agar sesuai dengan versi Partai. Kebenaran menjadi alat kekuasaan.",
-    "takeaway": "Jaga ingatan dan fakta dari manipulasi."
-   },
-   {
-    "title": "Pemberontakan diam-diam",
-    "summary": "Winston mulai menulis buku harian, sebuah tindakan kecil yang dianggap kejahatan.",
-    "takeaway": "Keberanian sering dimulai dari pikiran yang jujur."
-   },
-   {
-    "title": "Cinta sebagai perlawanan",
-    "summary": "Hubungannya dengan Julia menjadi ruang pribadi yang menentang kendali Partai.",
-    "takeaway": "Hubungan manusiawi bisa menjadi bentuk kebebasan."
-   },
-   {
-    "title": "Harapan palsu dan penyiksaan",
-    "summary": "Kepercayaan pada O'Brien berujung pengkhianatan. Di Kementerian Cinta, Winston dipaksa melepaskan keyakinannya.",
-    "takeaway": "Kekuasaan yang mutlak berusaha menguasai batin."
-   },
-   {
-    "title": "Peringatan untuk kita",
-    "summary": "Novel ini mengingatkan bahaya propaganda, bahasa yang dimiskinkan, dan kepatuhan tanpa pertanyaan.",
-    "takeaway": "Tetap kritis terhadap informasi dan bahasa yang dipakai."
-   }
-  ]
- },
- {
-  "id": 17,
-  "title": "The Little Prince",
-  "author": "Antoine de Saint-Exupéry",
-  "category": "Cerita Bermakna",
-  "summary": "Dongeng tentang seorang pilot yang bertemu pangeran kecil dari planet lain. Lewat kisah sederhana, buku ini berbicara tentang cinta, persahabatan, dan cara melihat dunia.",
-  "chapters": [
-   {
-    "title": "Gambar dan orang dewasa",
-    "summary": "Narator merasa orang dewasa hanya peduli pada angka dan gagal memahami imajinasi anak-anak.",
-    "takeaway": "Jangan kehilangan rasa ingin tahu masa kecil."
-   },
-   {
-    "title": "Pertemuan di gurun",
-    "summary": "Pangeran kecil muncul di gurun dan meminta sang pilot menggambar seekor domba.",
-    "takeaway": "Hal sederhana bisa menyimpan makna yang dalam."
-   },
-   {
-    "title": "Planet kecil dan mawar",
-    "summary": "Pangeran merawat planetnya dan seekor mawar yang manja. Ia pergi karena belum memahami cinta.",
-    "takeaway": "Cinta perlu dipahami lewat tindakan, bukan hanya kata."
-   },
-   {
-    "title": "Orang dewasa di planet lain",
-    "summary": "Ia bertemu raja, orang sombong, pemabuk, pebisnis, penyulut lampu, dan ahli geografi yang terjebak urusan masing-masing.",
-    "takeaway": "Jangan biarkan kesibukan mengaburkan hal yang penting."
-   },
-   {
-    "title": "Pelajaran dari rubah",
-    "summary": "Rubah mengajarkan bahwa menjinakkan berarti membangun ikatan, dan yang terpenting hanya terlihat dengan hati.",
-    "takeaway": "Waktu yang kamu berikan membuat seseorang berharga."
-   },
-   {
-    "title": "Kepulangan",
-    "summary": "Pangeran kembali ke planetnya, meninggalkan kenangan yang membuat bintang-bintang terasa hidup.",
-    "takeaway": "Kenangan tentang orang yang kita cintai tetap tinggal."
-   }
-  ]
- },
- {
-  "id": 18,
-  "title": "The Hobbit",
-  "author": "J. R. R. Tolkien",
-  "category": "Cerita Bermakna",
-  "summary": "Petualangan Bilbo Baggins, seorang hobbit pencinta kenyamanan yang ikut rombongan kurcaci merebut kembali harta dari naga Smaug.",
-  "chapters": [
-   {
-    "title": "Tamu tak terduga",
-    "summary": "Gandalf dan tiga belas kurcaci datang ke rumah Bilbo dan mengajaknya ikut dalam petualangan.",
-    "takeaway": "Kesempatan besar kadang datang tanpa diundang."
-   },
-   {
-    "title": "Troll, goblin, dan cincin",
-    "summary": "Di perjalanan, Bilbo menemukan cincin ajaib dan selamat dari Gollum lewat adu teka-teki.",
-    "takeaway": "Kecerdikan bisa mengalahkan kekuatan."
-   },
-   {
-    "title": "Hutan gelap dan pelarian",
-    "summary": "Bilbo semakin berani, menyelamatkan teman-temannya dari laba-laba dan penjara peri.",
-    "takeaway": "Keberanian tumbuh saat kita dipaksa bertindak."
-   },
-   {
-    "title": "Berhadapan dengan naga",
-    "summary": "Bilbo berbicara dengan Smaug dan menemukan titik lemahnya. Bard kemudian menumbangkan sang naga.",
-    "takeaway": "Amati kelemahan lawan sebelum bertindak."
-   },
-   {
-    "title": "Penyakit emas",
-    "summary": "Thorin dikuasai keserakahan. Bilbo menyerahkan Batu Arken demi mencegah perang.",
-    "takeaway": "Persahabatan lebih berharga daripada harta."
-   },
-   {
-    "title": "Pulang ke rumah",
-    "summary": "Setelah pertempuran lima pasukan, Bilbo kembali sebagai pribadi yang berubah.",
-    "takeaway": "Perjalanan mengubah cara kita memandang rumah."
-   }
-  ]
- },
- {
-  "id": 19,
-  "title": "Mindset",
-  "author": "Carol Dweck",
-  "category": "Pengembangan Diri",
-  "summary": "Cara kita memandang kemampuan memengaruhi cara kita belajar, bekerja, dan berhubungan. Pola pikir bertumbuh percaya bahwa kemampuan dapat dikembangkan.",
-  "chapters": [
-   {
-    "title": "Dua pola pikir",
-    "summary": "Pola pikir tetap melihat bakat sebagai sesuatu yang sudah jadi. Pola pikir bertumbuh melihatnya sebagai hasil usaha dan belajar.",
-    "takeaway": "Anggap kemampuan sebagai sesuatu yang bisa dilatih."
-   },
-   {
-    "title": "Menghadapi kegagalan",
-    "summary": "Dengan pola pikir bertumbuh, kegagalan menjadi informasi untuk memperbaiki diri, bukan vonis atas diri.",
-    "takeaway": "Tanyakan apa yang bisa dipelajari dari kegagalan."
-   },
-   {
-    "title": "Pujian yang tepat",
-    "summary": "Memuji usaha dan strategi lebih membantu daripada memuji kecerdasan semata.",
-    "takeaway": "Hargai proses, bukan hanya hasil."
-   },
-   {
-    "title": "Dalam olahraga dan bisnis",
-    "summary": "Atlet dan pemimpin yang terus belajar cenderung bertahan lebih lama daripada mereka yang hanya mengandalkan bakat.",
-    "takeaway": "Bangun budaya yang mendorong pembelajaran."
-   },
-   {
-    "title": "Dalam hubungan",
-    "summary": "Hubungan yang sehat membutuhkan usaha dan komunikasi, bukan anggapan bahwa semuanya harus berjalan otomatis.",
-    "takeaway": "Rawat hubungan dengan kemauan untuk berkembang."
-   },
-   {
-    "title": "Mengubah pola pikir",
-    "summary": "Perubahan dimulai dengan menyadari suara pola pikir tetap dan memilih respons yang lebih terbuka.",
-    "takeaway": "Kenali saat kamu mulai menghakimi kemampuanmu."
-   }
-  ]
- },
- {
-  "id": 20,
-  "title": "Essentialism",
-  "author": "Greg McKeown",
-  "category": "Performa Tinggi",
-  "summary": "Seni melakukan lebih sedikit hal, tetapi lebih baik. Buku ini mengajak memilih dengan sengaja apa yang benar-benar penting dan melepaskan sisanya.",
-  "chapters": [
-   {
-    "title": "Lebih sedikit, lebih baik",
-    "summary": "Mencoba melakukan semuanya membuat hasil menjadi biasa-biasa saja. Fokus pada yang esensial memberi dampak lebih besar.",
-    "takeaway": "Pilih sedikit prioritas yang paling berarti."
-   },
-   {
-    "title": "Pilihan dan kompromi",
-    "summary": "Setiap pilihan berarti melepaskan pilihan lain. Menyadari kompromi ini membuat keputusan lebih jernih.",
-    "takeaway": "Akui bahwa kamu selalu sedang memilih."
-   },
-   {
-    "title": "Menjelajah",
-    "summary": "Luangkan waktu untuk berpikir, mengamati, dan tidur cukup agar bisa membedakan yang penting dari yang ramai.",
-    "takeaway": "Beri ruang untuk merenung sebelum memutuskan."
-   },
-   {
-    "title": "Menyingkirkan",
-    "summary": "Mengatakan tidak dengan sopan dan menetapkan kriteria yang ketat melindungi waktu dari hal yang tidak esensial.",
-    "takeaway": "Jika bukan ya yang jelas, anggap tidak."
-   },
-   {
-    "title": "Menjalankan",
-    "summary": "Rutinitas, penyangga waktu, dan menghapus hambatan membuat pelaksanaan prioritas terasa ringan.",
-    "takeaway": "Buat hal penting menjadi kebiasaan otomatis."
-   },
-   {
-    "title": "Menjadi esensialis",
-    "summary": "Esensialisme adalah cara hidup, bukan sekadar teknik manajemen waktu.",
-    "takeaway": "Tinjau ulang komitmenmu secara berkala."
-   }
-  ]
- },
- {
-  "id": 21,
-  "title": "The Body Keeps the Score",
-  "author": "Bessel van der Kolk",
-  "category": "Kesehatan",
-  "summary": "Penjelasan tentang bagaimana trauma membekas di otak dan tubuh, serta berbagai jalan pemulihan yang melibatkan rasa aman, tubuh, dan hubungan.",
-  "chapters": [
-   {
-    "title": "Trauma yang membekas",
-    "summary": "Pengalaman traumatis dapat membuat tubuh terus berada dalam keadaan siaga meski bahaya sudah berlalu.",
-    "takeaway": "Reaksi tubuh sering menyimpan jejak pengalaman lama."
-   },
-   {
-    "title": "Otak yang terjebak",
-    "summary": "Trauma mengganggu cara otak memproses ingatan dan emosi, sehingga masa lalu terasa seperti sedang terjadi.",
-    "takeaway": "Pahami bahwa respons trauma bukan sekadar kelemahan."
-   },
-   {
-    "title": "Pengaruh masa kecil",
-    "summary": "Pengalaman awal membentuk perkembangan otak dan kemampuan mengatur emosi.",
-    "takeaway": "Rasa aman sejak dini sangat menentukan."
-   },
-   {
-    "title": "Melampaui kata-kata",
-    "summary": "Bercerita saja tidak selalu cukup karena trauma juga tersimpan dalam sensasi tubuh.",
-    "takeaway": "Perhatikan sinyal tubuh sebagai bagian dari pemulihan."
-   },
-   {
-    "title": "Pemulihan lewat tubuh",
-    "summary": "Gerak, napas, dan kesadaran tubuh dapat membantu mengembalikan rasa kendali.",
-    "takeaway": "Latihan yang menenangkan tubuh bisa mendukung pemulihan."
-   },
-   {
-    "title": "Hubungan sebagai obat",
-    "summary": "Hubungan yang aman dan saling percaya menjadi bagian penting dari penyembuhan.",
-    "takeaway": "Cari dukungan yang membuatmu merasa aman."
-   }
-  ]
- },
- {
-  "id": 22,
-  "title": "Why We Sleep",
-  "author": "Matthew Walker",
-  "category": "Kesehatan",
-  "summary": "Ulasan tentang peran tidur bagi otak dan tubuh, bahaya kurang tidur, dan kebiasaan yang membantu tidur lebih nyenyak.",
-  "chapters": [
-   {
-    "title": "Dua pengatur tidur",
-    "summary": "Jam biologis dan tekanan tidur yang menumpuk selama terjaga menentukan kapan kita mengantuk.",
-    "takeaway": "Jaga jadwal tidur dan bangun yang teratur."
-   },
-   {
-    "title": "Dua jenis tidur",
-    "summary": "Tidur non-REM dan REM bergantian sepanjang malam dan sama-sama penting bagi ingatan serta emosi.",
-    "takeaway": "Beri waktu tidur yang cukup untuk semua tahap."
-   },
-   {
-    "title": "Dampak kurang tidur",
-    "summary": "Kurang tidur melemahkan konsentrasi, suasana hati, daya tahan tubuh, dan kesehatan jangka panjang.",
-    "takeaway": "Jangan anggap kurang tidur sebagai tanda ketangguhan."
-   },
-   {
-    "title": "Pengganggu tidur modern",
-    "summary": "Cahaya buatan, kafein, alkohol, dan jadwal yang tidak teratur mengganggu tidur alami.",
-    "takeaway": "Kurangi kafein dan layar menjelang tidur."
-   },
-   {
-    "title": "Kebiasaan tidur sehat",
-    "summary": "Kamar yang sejuk dan gelap, rutinitas tenang, serta waktu tidur yang konsisten membantu.",
-    "takeaway": "Ciptakan ritual menjelang tidur yang menenangkan."
-   },
-   {
-    "title": "Tidur sebagai prioritas",
-    "summary": "Tidur bukan waktu yang terbuang, melainkan fondasi kesehatan dan kinerja.",
-    "takeaway": "Perlakukan tidur sebagai kebutuhan utama."
-   }
-  ]
- },
- {
-  "id": 23,
-  "title": "Meditations",
-  "author": "Marcus Aurelius",
-  "category": "Kebijaksanaan",
-  "summary": "Catatan pribadi seorang kaisar Romawi tentang cara hidup dengan tenang, adil, dan selaras dengan akal budi di tengah tekanan.",
-  "chapters": [
-   {
-    "title": "Kendali dan yang di luar kendali",
-    "summary": "Kita tidak menguasai semua peristiwa, tetapi kita menguasai penilaian dan tindakan kita sendiri.",
-    "takeaway": "Arahkan usaha pada hal yang bisa kamu kendalikan."
-   },
-   {
-    "title": "Persepsi membentuk pengalaman",
-    "summary": "Gangguan sering datang dari cara kita menilai peristiwa, bukan dari peristiwanya semata.",
-    "takeaway": "Periksa penilaianmu sebelum bereaksi."
-   },
-   {
-    "title": "Kewajiban dan kebajikan",
-    "summary": "Hidup yang baik dijalani dengan melakukan tugas secara jujur dan adil.",
-    "takeaway": "Lakukan yang benar meski tidak dilihat orang."
-   },
-   {
-    "title": "Ketenangan di tengah badai",
-    "summary": "Pikiran yang terlatih dapat tetap teguh seperti batu karang yang dihantam ombak.",
-    "takeaway": "Kembali ke dalam diri saat keadaan kacau."
-   },
-   {
-    "title": "Mengingat kefanaan",
-    "summary": "Kesadaran bahwa hidup singkat mendorong kita memakai waktu dengan bijak.",
-    "takeaway": "Gunakan hari ini untuk hal yang berarti."
-   },
-   {
-    "title": "Saling terhubung",
-    "summary": "Manusia diciptakan untuk bekerja sama. Kesederhanaan dan kebaikan pada sesama adalah bagian dari hidup yang selaras.",
-    "takeaway": "Perlakukan orang lain sebagai bagian dari satu kesatuan."
-   }
-  ]
- },
- {
-  "id": 24,
-  "title": "The 48 Laws of Power",
-  "author": "Robert Greene",
-  "category": "Pikiran & Perilaku",
-  "summary": "Kumpulan pengamatan tentang dinamika kekuasaan dari berbagai kisah sejarah. Buku ini lebih berguna dibaca sebagai peta untuk mengenali permainan pengaruh di sekitar kita.",
-  "chapters": [
-   {
-    "title": "Membaca hierarki",
-    "summary": "Memahami posisi dan kepekaan orang yang berkuasa membantu menghindari konflik yang tidak perlu.",
-    "takeaway": "Pahami dinamika sebelum menonjolkan diri."
-   },
-   {
-    "title": "Reputasi dan perhatian",
-    "summary": "Reputasi memengaruhi cara orang memperlakukan kita, dan perhatian adalah sumber pengaruh.",
-    "takeaway": "Jaga nama baik lewat tindakan yang konsisten."
-   },
-   {
-    "title": "Menarik, bukan memaksa",
-    "summary": "Membuat orang lain datang dengan sendirinya sering lebih efektif daripada mengejar.",
-    "takeaway": "Bangun nilai yang membuat orang ingin mendekat."
-   },
-   {
-    "title": "Mengenali lawan",
-    "summary": "Mengamati motif dan pola perilaku orang lain membantu mengantisipasi langkah mereka.",
-    "takeaway": "Perhatikan tindakan, bukan hanya ucapan."
-   },
-   {
-    "title": "Waktu dan perencanaan",
-    "summary": "Kesabaran, perencanaan hingga akhir, dan keberanian di saat yang tepat menentukan hasil.",
-    "takeaway": "Rencanakan langkah akhir sebelum memulai."
-   },
-   {
-    "title": "Tahu kapan berhenti",
-    "summary": "Kemenangan yang berlebihan bisa berbalik menjadi kekalahan. Mengendalikan diri menjaga posisi.",
-    "takeaway": "Berhenti saat tujuan sudah tercapai."
-   }
-  ]
- },
- {
-  "id": 25,
-  "title": "The Intelligent Investor",
-  "author": "Benjamin Graham",
-  "category": "Kekayaan & Keuangan",
-  "summary": "Panduan klasik investasi nilai yang menekankan disiplin, kehati-hatian, dan kemampuan mengendalikan emosi di tengah gejolak pasar.",
-  "chapters": [
-   {
-    "title": "Investor atau spekulan",
-    "summary": "Investasi berlandaskan analisis dan perlindungan modal, sedangkan spekulasi bertaruh pada pergerakan harga.",
-    "takeaway": "Ketahui apakah kamu sedang berinvestasi atau berspekulasi."
-   },
-   {
-    "title": "Tuan Pasar",
-    "summary": "Pasar digambarkan sebagai rekan bisnis yang suasana hatinya berubah-ubah dan setiap hari menawarkan harga.",
-    "takeaway": "Manfaatkan harga pasar, jangan diperintah olehnya."
-   },
-   {
-    "title": "Margin keamanan",
-    "summary": "Membeli jauh di bawah nilai wajar memberi ruang untuk kesalahan perkiraan.",
-    "takeaway": "Sisakan ruang aman dalam setiap keputusan."
-   },
-   {
-    "title": "Investor defensif dan aktif",
-    "summary": "Investor defensif memilih cara sederhana dan terdiversifikasi, sementara investor aktif mencurahkan waktu untuk riset.",
-    "takeaway": "Pilih pendekatan yang sesuai dengan waktu dan kemampuanmu."
-   },
-   {
-    "title": "Emosi dan inflasi",
-    "summary": "Musuh terbesar investor sering adalah dirinya sendiri. Inflasi juga diam-diam menggerus nilai uang.",
-    "takeaway": "Tetap disiplin dan perhitungkan daya beli."
-   },
-   {
-    "title": "Keseimbangan portofolio",
-    "summary": "Pembagian yang wajar antara saham dan obligasi serta penyeimbangan berkala menjaga risiko.",
-    "takeaway": "Tinjau alokasi secara teratur tanpa panik."
-   }
-  ]
- },
- {
-  "id": 26,
-  "title": "The Richest Man in Babylon",
-  "author": "George S. Clason",
-  "category": "Kekayaan & Keuangan",
-  "summary": "Kumpulan perumpamaan dari kota kuno Babilonia tentang menabung, berinvestasi, dan melindungi kekayaan.",
-  "chapters": [
-   {
-    "title": "Arkad yang kaya",
-    "summary": "Arkad memulai dari pekerjaan sederhana dan menjadi kaya berkat kebiasaan mengelola uang.",
-    "takeaway": "Kekayaan dibangun dari kebiasaan, bukan keberuntungan semata."
-   },
-   {
-    "title": "Bayar dirimu lebih dulu",
-    "summary": "Sisihkan sebagian dari setiap penghasilan sebelum membelanjakan sisanya.",
-    "takeaway": "Tabung setidaknya sepersepuluh penghasilan."
-   },
-   {
-    "title": "Kendalikan pengeluaran",
-    "summary": "Keinginan cenderung tumbuh mengikuti penghasilan, sehingga anggaran perlu dijaga.",
-    "takeaway": "Bedakan kebutuhan dari keinginan."
-   },
-   {
-    "title": "Buat uang bekerja",
-    "summary": "Tabungan yang diinvestasikan dengan bijak akan menghasilkan tambahan penghasilan.",
-    "takeaway": "Putar uangmu pada hal yang kamu pahami."
-   },
-   {
-    "title": "Lindungi dan tingkatkan kemampuan",
-    "summary": "Hindari tawaran yang terlalu menggiurkan, miliki tempat tinggal, dan terus belajar.",
-    "takeaway": "Minta nasihat dari orang yang berpengalaman."
-   },
-   {
-    "title": "Tekad dan kerja",
-    "summary": "Kisah pedagang unta dan pekerja yang tekun menunjukkan bahwa ketekunan membuka jalan keluar dari kesulitan.",
-    "takeaway": "Lunasi utang secara bertahap dan terus bekerja."
-   }
-  ]
- },
- {
-  "id": 27,
-  "title": "Principles",
-  "author": "Ray Dalio",
-  "category": "Bisnis & Kepemimpinan",
-  "summary": "Kumpulan prinsip hidup dan kerja dari pendiri sebuah perusahaan investasi, yang lahir dari kegagalan dan kebiasaan merefleksikan kesalahan.",
-  "chapters": [
-   {
-    "title": "Belajar dari kegagalan",
-    "summary": "Kesalahan besar di awal karier mendorong Dalio menyusun prinsip agar tidak mengulanginya.",
-    "takeaway": "Ubah kegagalan menjadi pelajaran tertulis."
-   },
-   {
-    "title": "Apa itu prinsip",
-    "summary": "Prinsip adalah pegangan untuk menghadapi situasi yang berulang secara konsisten.",
-    "takeaway": "Tuliskan prinsip yang memandu keputusanmu."
-   },
-   {
-    "title": "Proses lima langkah",
-    "summary": "Tetapkan tujuan, kenali masalah, diagnosis akarnya, rancang rencana, lalu jalankan.",
-    "takeaway": "Jangan melompati tahap diagnosis masalah."
-   },
-   {
-    "title": "Kebenaran radikal",
-    "summary": "Keterbukaan terhadap kenyataan dan masukan orang lain membantu melihat kelemahan sendiri.",
-    "takeaway": "Sambut kritik yang jujur."
-   },
-   {
-    "title": "Meritokrasi gagasan",
-    "summary": "Keputusan terbaik lahir ketika gagasan dinilai berdasarkan kualitas dan rekam jejak, bukan jabatan.",
-    "takeaway": "Biarkan argumen terbaik menang."
-   },
-   {
-    "title": "Sakit ditambah refleksi",
-    "summary": "Rasa sakit yang direnungkan menjadi kemajuan. Kerendahan hati dan keberanian perlu berjalan bersama.",
-    "takeaway": "Renungkan kesalahan sebelum melangkah lagi."
-   }
-  ]
- },
- {
-  "id": 28,
-  "title": "Never Split the Difference",
-  "author": "Chris Voss",
-  "category": "Komunikasi",
-  "summary": "Teknik negosiasi dari mantan negosiator sandera FBI yang menekankan empati taktis dan pemahaman emosi lawan bicara.",
-  "chapters": [
-   {
-    "title": "Empati taktis",
-    "summary": "Memahami perasaan dan sudut pandang lawan bicara membuat mereka lebih terbuka.",
-    "takeaway": "Tunjukkan bahwa kamu memahami posisi mereka."
-   },
-   {
-    "title": "Mencerminkan dan melabeli",
-    "summary": "Mengulang kata terakhir dan menamai emosi lawan bicara mendorong mereka bercerita lebih banyak.",
-    "takeaway": "Sebutkan emosi yang kamu tangkap dengan tenang."
-   },
-   {
-    "title": "Kekuatan kata tidak",
-    "summary": "Memberi ruang untuk menolak membuat orang merasa aman dan memegang kendali.",
-    "takeaway": "Ajukan pertanyaan yang memungkinkan jawaban tidak."
-   },
-   {
-    "title": "Itu benar",
-    "summary": "Ringkasan yang tepat atas pandangan lawan bicara membuat mereka merasa benar-benar dipahami.",
-    "takeaway": "Rangkum pandangan mereka sampai mereka mengiyakan."
-   },
-   {
-    "title": "Pertanyaan terkalibrasi",
-    "summary": "Pertanyaan bagaimana dan apa mengajak lawan bicara ikut mencari solusi.",
-    "takeaway": "Gunakan pertanyaan terbuka alih-alih tuntutan."
-   },
-   {
-    "title": "Tawar-menawar dan angsa hitam",
-    "summary": "Penawaran bertahap yang terencana dan informasi tersembunyi dapat mengubah arah negosiasi.",
-    "takeaway": "Cari informasi yang belum terungkap."
-   }
-  ]
- },
- {
-  "id": 29,
-  "title": "Factfulness",
-  "author": "Hans Rosling",
-  "category": "Dunia & Budaya",
-  "summary": "Ajakan melihat dunia berdasarkan data. Banyak orang mengira dunia lebih buruk daripada kenyataannya karena berbagai insting dramatis.",
-  "chapters": [
-   {
-    "title": "Dunia yang salah dipahami",
-    "summary": "Banyak orang, termasuk para ahli, keliru menilai kondisi dunia karena gambaran lama yang tertanam.",
-    "takeaway": "Perbarui pemahamanmu dengan data terbaru."
-   },
-   {
-    "title": "Kesenjangan dan negativitas",
-    "summary": "Kita cenderung membelah dunia menjadi dua kubu dan lebih memperhatikan kabar buruk.",
-    "takeaway": "Lihat bahwa sebagian besar orang berada di tengah."
-   },
-   {
-    "title": "Garis lurus dan ketakutan",
-    "summary": "Tren tidak selalu berlanjut lurus, dan hal yang menakutkan belum tentu yang paling berisiko.",
-    "takeaway": "Bedakan rasa takut dari risiko nyata."
-   },
-   {
-    "title": "Ukuran dan generalisasi",
-    "summary": "Angka tunggal bisa menyesatkan tanpa perbandingan, dan satu contoh tidak mewakili semua.",
-    "takeaway": "Bandingkan angka dan periksa asumsi kelompok."
-   },
-   {
-    "title": "Takdir dan sudut pandang tunggal",
-    "summary": "Budaya dan negara bisa berubah, dan satu cara pandang jarang cukup untuk menjelaskan masalah.",
-    "takeaway": "Gunakan lebih dari satu sudut pandang."
-   },
-   {
-    "title": "Menyalahkan dan urgensi",
-    "summary": "Mencari kambing hitam dan panik menghalangi pemahaman sistem.",
-    "takeaway": "Cari penyebab sistemik dan ambil waktu untuk berpikir."
-   }
-  ]
- },
- {
-  "id": 30,
-  "title": "The Power of Now",
-  "author": "Eckhart Tolle",
-  "category": "Kebijaksanaan",
-  "summary": "Ajakan untuk hadir sepenuhnya di saat ini dan tidak larut dalam arus pikiran tentang masa lalu maupun masa depan.",
-  "chapters": [
-   {
-    "title": "Kamu bukan pikiranmu",
-    "summary": "Mengamati pikiran tanpa melebur dengannya membuka jarak antara kesadaran dan isi kepala.",
-    "takeaway": "Amati pikiranmu seperti seorang pengamat."
-   },
-   {
-    "title": "Waktu dan perlawanan",
-    "summary": "Penderitaan sering lahir dari penolakan terhadap saat ini dan keterikatan pada masa lalu atau masa depan.",
-    "takeaway": "Kembali ke apa yang sedang terjadi sekarang."
-   },
-   {
-    "title": "Tubuh rasa sakit",
-    "summary": "Emosi lama yang menumpuk bisa bangkit dan menguasai reaksi jika tidak disadari.",
-    "takeaway": "Kenali emosi lama saat ia muncul."
-   },
-   {
-    "title": "Masuk ke saat ini",
-    "summary": "Memperhatikan napas dan sensasi tubuh membantu pikiran kembali hadir.",
-    "takeaway": "Gunakan napas sebagai jangkar perhatian."
-   },
-   {
-    "title": "Kehadiran dalam hubungan",
-    "summary": "Hubungan menjadi lebih jernih ketika kita hadir tanpa membawa tuntutan dan luka lama.",
-    "takeaway": "Dengarkan orang lain dengan kehadiran penuh."
-   },
-   {
-    "title": "Menerima yang ada",
-    "summary": "Menerima keadaan bukan berarti menyerah, melainkan berhenti melawan kenyataan sebelum bertindak.",
-    "takeaway": "Terima dulu, lalu bertindak dengan jernih."
-   }
-  ]
- },
- {
-  "id": 31,
-  "title": "The Four Agreements",
-  "author": "Don Miguel Ruiz",
-  "category": "Kebijaksanaan",
-  "summary": "Empat kesepakatan sederhana untuk melepaskan keyakinan yang membatasi dan menjalani hidup dengan lebih bebas.",
-  "chapters": [
-   {
-    "title": "Kesepakatan yang diwariskan",
-    "summary": "Sejak kecil kita menerima banyak aturan dan keyakinan dari lingkungan tanpa memilihnya.",
-    "takeaway": "Tinjau ulang keyakinan yang kamu warisi."
-   },
-   {
-    "title": "Berkatalah dengan tulus",
-    "summary": "Kata-kata memiliki kekuatan. Menggunakannya dengan jujur dan baik menjaga diri dan orang lain.",
-    "takeaway": "Gunakan kata-kata untuk membangun, bukan melukai."
-   },
-   {
-    "title": "Jangan mengambil hati",
-    "summary": "Ucapan dan tindakan orang lain lebih banyak mencerminkan dunia mereka sendiri.",
-    "takeaway": "Jangan jadikan reaksi orang lain sebagai ukuran dirimu."
-   },
-   {
-    "title": "Jangan berasumsi",
-    "summary": "Asumsi sering menimbulkan salah paham. Bertanya dan berkomunikasi dengan jelas mencegahnya.",
-    "takeaway": "Tanyakan langsung daripada menebak."
-   },
-   {
-    "title": "Selalu lakukan yang terbaik",
-    "summary": "Yang terbaik berubah sesuai keadaan. Melakukannya tanpa menghakimi diri mengurangi penyesalan.",
-    "takeaway": "Berikan yang terbaik sesuai kemampuanmu hari ini."
-   },
-   {
-    "title": "Jalan menuju kebebasan",
-    "summary": "Melatih keempat kesepakatan ini secara berulang perlahan mengganti kebiasaan lama.",
-    "takeaway": "Ulangi latihan sampai menjadi kebiasaan baru."
-   }
-  ]
- },
- {
-  "id": 32,
-  "title": "Shoe Dog",
-  "author": "Phil Knight",
-  "category": "Biografi & Memoar",
-  "summary": "Memoar pendiri Nike tentang perjalanan panjang dari menjual sepatu impor dari bagasi mobil hingga membangun merek olahraga dunia.",
-  "chapters": [
-   {
-    "title": "Ide gila",
-    "summary": "Phil Knight percaya sepatu lari dari Jepang bisa bersaing di Amerika dan memutuskan mencoba.",
-    "takeaway": "Ide yang tampak gila layak diuji dengan tindakan."
-   },
-   {
-    "title": "Menjual dari bagasi",
-    "summary": "Ia memulai dengan menjual sepatu Onitsuka di ajang lari.",
-    "takeaway": "Mulai dari tempat pelangganmu berada."
-   },
-   {
-    "title": "Tim yang unik",
-    "summary": "Rekan-rekan awal yang eksentrik tetapi setia menjadi tulang punggung perusahaan.",
-    "takeaway": "Kelilingi dirimu dengan orang yang peduli pada misi."
-   },
-   {
-    "title": "Hidup di tepi jurang",
-    "summary": "Arus kas yang ketat dan tekanan bank terus menghantui pertumbuhan perusahaan.",
-    "takeaway": "Pertumbuhan cepat tetap membutuhkan pengelolaan kas."
-   },
-   {
-    "title": "Inovasi dan perpisahan",
-    "summary": "Bill Bowerman bereksperimen dengan sol sepatu, dan konflik dengan pemasok mendorong lahirnya merek sendiri.",
-    "takeaway": "Krisis bisa memaksa lahirnya identitas baru."
-   },
-   {
-    "title": "Bertahan hingga berhasil",
-    "summary": "Setelah berbagai krisis hukum dan keuangan, perusahaan akhirnya go public.",
-    "takeaway": "Ketekunan melewati masa sulit adalah bagian dari perjalanan."
-   }
-  ]
- },
- {
-  "id": 33,
-  "title": "Start with Why",
-  "author": "Simon Sinek",
-  "category": "Bisnis & Kepemimpinan",
-  "summary": "Pemimpin dan organisasi yang menginspirasi memulai dari alasan mengapa mereka ada, bukan dari apa yang mereka jual.",
-  "chapters": [
-   {
-    "title": "Manipulasi atau inspirasi",
-    "summary": "Perilaku bisa didorong lewat iming-iming atau lewat keyakinan yang tulus. Inspirasi menghasilkan kesetiaan yang lebih awet.",
-    "takeaway": "Bangun alasan yang membuat orang ingin ikut."
-   },
-   {
-    "title": "Lingkaran emas",
-    "summary": "Komunikasi yang menginspirasi bergerak dari mengapa, ke bagaimana, lalu ke apa.",
-    "takeaway": "Mulai penjelasanmu dari alasan di baliknya."
-   },
-   {
-    "title": "Dasar biologis",
-    "summary": "Keputusan sering diambil oleh bagian otak yang terkait perasaan, lalu dijelaskan dengan logika.",
-    "takeaway": "Sentuh keyakinan, bukan hanya data."
-   },
-   {
-    "title": "Kepercayaan dan loyalitas",
-    "summary": "Orang setia pada mereka yang berbagi nilai yang sama.",
-    "takeaway": "Rekrut dan layani orang yang percaya pada tujuanmu."
-   },
-   {
-    "title": "Penyebaran inovasi",
-    "summary": "Gagasan baru menyebar lewat para pengadopsi awal yang percaya pada visinya.",
-    "takeaway": "Rangkul mereka yang paling dulu percaya."
-   },
-   {
-    "title": "Jelas, disiplin, konsisten",
-    "summary": "Alasan harus jelas, cara menjalankannya disiplin, dan hasilnya konsisten dengan alasan itu.",
-    "takeaway": "Selaraskan tindakan dengan tujuan yang kamu nyatakan."
-   }
-  ]
- },
- {
-  "id": 34,
-  "title": "The Lean Startup",
-  "author": "Eric Ries",
-  "category": "Bisnis & Kepemimpinan",
-  "summary": "Metode membangun usaha baru di tengah ketidakpastian dengan bereksperimen cepat, mengukur hasil, dan belajar dari pelanggan.",
-  "chapters": [
-   {
-    "title": "Masalah cara lama",
-    "summary": "Rencana bisnis yang panjang sering gagal karena asumsi tentang pelanggan belum diuji.",
-    "takeaway": "Perlakukan rencanamu sebagai kumpulan hipotesis."
-   },
-   {
-    "title": "Bangun, ukur, pelajari",
-    "summary": "Siklus membangun produk, mengukur respons, dan belajar darinya adalah inti metode ini.",
-    "takeaway": "Percepat putaran belajar dari pelanggan."
-   },
-   {
-    "title": "Produk minimum",
-    "summary": "Versi paling sederhana yang cukup untuk menguji asumsi menghemat waktu dan biaya.",
-    "takeaway": "Rilis versi kecil untuk menguji gagasan utama."
-   },
-   {
-    "title": "Mengukur yang berarti",
-    "summary": "Metrik yang dapat ditindaklanjuti lebih berguna daripada angka yang hanya terlihat bagus.",
-    "takeaway": "Pilih ukuran yang benar-benar menunjukkan kemajuan."
-   },
-   {
-    "title": "Berputar atau bertahan",
-    "summary": "Hasil eksperimen menentukan apakah strategi perlu diubah arahnya atau dilanjutkan.",
-    "takeaway": "Berani mengubah arah saat data menunjukkan sebaliknya."
-   },
-   {
-    "title": "Mesin pertumbuhan",
-    "summary": "Pertumbuhan dapat datang dari pelanggan yang bertahan, penyebaran dari mulut ke mulut, atau pemasaran berbayar.",
-    "takeaway": "Kenali mesin pertumbuhan yang paling cocok."
-   }
-  ]
- },
- {
-  "id": 35,
-  "title": "Outliers",
-  "author": "Malcolm Gladwell",
-  "category": "Pikiran & Perilaku",
-  "summary": "Kesuksesan luar biasa tidak hanya lahir dari bakat dan kerja keras, tetapi juga dari kesempatan, waktu, budaya, dan komunitas.",
-  "chapters": [
-   {
-    "title": "Keuntungan tersembunyi",
-    "summary": "Pemain hoki yang lahir di awal tahun mendapat keuntungan usia yang menumpuk seiring waktu.",
-    "takeaway": "Perhatikan keuntungan awal yang sering tak terlihat."
-   },
-   {
-    "title": "Latihan yang panjang",
-    "summary": "Penguasaan tingkat tinggi membutuhkan latihan yang sangat banyak, dan kesempatan untuk berlatih tidak merata.",
-    "takeaway": "Beri dirimu waktu dan ruang untuk berlatih."
-   },
-   {
-    "title": "Waktu dan generasi",
-    "summary": "Lahir pada masa tertentu dapat membuka peluang yang tidak dimiliki generasi lain.",
-    "takeaway": "Kenali peluang yang hadir di zamanmu."
-   },
-   {
-    "title": "Kecerdasan saja tidak cukup",
-    "summary": "Kecerdasan praktis dan dukungan keluarga ikut menentukan sejauh mana bakat berkembang.",
-    "takeaway": "Asah keterampilan sosial dan praktis."
-   },
-   {
-    "title": "Warisan budaya",
-    "summary": "Nilai dan kebiasaan yang diwariskan budaya memengaruhi cara orang bekerja dan berkomunikasi.",
-    "takeaway": "Sadari pengaruh budaya dalam perilakumu."
-   },
-   {
-    "title": "Kekuatan komunitas",
-    "summary": "Kisah Roseto menunjukkan bahwa ikatan sosial yang kuat dapat menopang kesehatan dan kesejahteraan.",
-    "takeaway": "Bangun komunitas yang saling mendukung."
-   }
-  ]
- },
- {
-  "id": 36,
-  "title": "Dune",
-  "author": "Frank Herbert",
-  "category": "Cerita Bermakna",
-  "summary": "Epos fiksi ilmiah tentang perebutan planet gurun Arrakis, satu-satunya sumber rempah yang menopang peradaban antarbintang.",
-  "chapters": [
-   {
-    "title": "Planet gurun",
-    "summary": "Arrakis keras dan mematikan, tetapi rempahnya membuat semua kekuatan berebut menguasainya.",
-    "takeaway": "Sumber daya langka selalu menarik perebutan kuasa."
-   },
-   {
-    "title": "Hadiah yang menjebak",
-    "summary": "Keluarga Atreides menerima kekuasaan atas Arrakis, yang ternyata adalah jebakan Kaisar dan keluarga Harkonnen.",
-    "takeaway": "Waspadai tawaran yang terlalu menguntungkan."
-   },
-   {
-    "title": "Pengkhianatan",
-    "summary": "Serangan dari dalam menjatuhkan Atreides. Paul dan ibunya melarikan diri ke gurun.",
-    "takeaway": "Ancaman bisa datang dari orang terdekat."
-   },
-   {
-    "title": "Hukum gurun",
-    "summary": "Bangsa Fremen hidup dengan menghargai setiap tetes air dan menyimpan kekuatan yang diremehkan.",
-    "takeaway": "Hormati kearifan mereka yang hidup di lingkungan keras."
-   },
-   {
-    "title": "Ramalan dan kekuasaan",
-    "summary": "Paul menjadi pemimpin Fremen dan dipandang sebagai juru selamat, sementara ia melihat bahaya di balik pengikutnya.",
-    "takeaway": "Waspadai pemujaan buta terhadap seorang pemimpin."
-   },
-   {
-    "title": "Kemenangan yang pahit",
-    "summary": "Paul merebut takhta, tetapi kemenangannya membuka jalan bagi perang besar.",
-    "takeaway": "Kemenangan pun memiliki harga yang harus ditimbang."
-   }
-  ]
- }
+  {
+    "id": 1,
+    "title": "The Code Book",
+    "author": "Simon Singh",
+    "category": "Sains",
+    "summary": "Simon Singh menelusuri sejarah kode rahasia, dari sandi Caesar sampai enkripsi komputer modern. Pertarungan antara pembuat kode dan pemecah kode mengubah perang, diplomasi, dan cara kita berkomunikasi di internet.",
+    "chapters": [
+      {
+        "title": "Sandi pengganti huruf",
+        "summary": "Sandi awal mengganti setiap huruf dengan huruf lain. Analisis frekuensi, yaitu menghitung huruf yang paling sering muncul, bisa membongkarnya.",
+        "takeaway": "Pola kemunculan bisa membuka rahasia."
+      },
+      {
+        "title": "Mary dan kode yang menentukan",
+        "summary": "Singh menceritakan kisah sejarah ketika pesan tersandi memengaruhi nasib tokoh penting. Kode bisa mengubah sejarah.",
+        "takeaway": "Pesan rahasia punya dampak nyata."
+      },
+      {
+        "title": "Mesin sandi",
+        "summary": "Mesin seperti Enigma membuat sandi jauh lebih rumit. Pemecah kode menjawab dengan matematika, kerja sama, dan mesin baru.",
+        "takeaway": "Kerumitan bisa ditaklukkan dengan pola dan ketekunan."
+      },
+      {
+        "title": "Kunci yang dibagikan",
+        "summary": "Masalah besar kriptografi adalah cara berbagi kunci dengan aman. Penemuan kunci publik menyelesaikan masalah ini dengan matematika.",
+        "takeaway": "Matematika memungkinkan rahasia dikirim secara aman."
+      },
+      {
+        "title": "Kode di dunia digital",
+        "summary": "Belanja dan pesan daring dilindungi enkripsi. Tanpa kode, informasi pribadi mudah disalahgunakan.",
+        "takeaway": "Enkripsi menjaga kehidupan digital."
+      },
+      {
+        "title": "Masa depan kode",
+        "summary": "Komputer kuantum dan metode baru akan mengubah permainan kode. Perlombaan pembuat dan pemecah kode terus berlanjut.",
+        "takeaway": "Keamanan selalu berkembang."
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "category": "Sastra Klasik",
+    "summary": "Huxley membayangkan masa depan ketika manusia diproduksi di pabrik, dikondisikan sejak lahir, dan ditenangkan oleh hiburan serta obat soma. Kebahagiaan yang dipaksakan ternyata menuntut harga berupa kebebasan dan kemanusiaan.",
+    "chapters": [
+      {
+        "title": "Pusat penetasan",
+        "summary": "Para mahasiswa diajak berkeliling fasilitas tempat manusia diproduksi dan dibagi ke dalam kasta sejak sebelum lahir.",
+        "takeaway": "Kendali bisa dimulai bahkan sebelum seseorang lahir."
+      },
+      {
+        "title": "Pengondisian",
+        "summary": "Anak-anak dibentuk lewat hipnopedia dan pengondisian agar mencintai peran dan konsumsi mereka.",
+        "takeaway": "Kebiasaan yang ditanamkan sejak dini terasa seperti pilihan sendiri."
+      },
+      {
+        "title": "Bernard dan Lenina",
+        "summary": "Bernard Marx merasa tidak nyaman dengan masyarakatnya, sementara Lenina mengikuti norma dengan patuh.",
+        "takeaway": "Kegelisahan bisa menjadi tanda kesadaran."
+      },
+      {
+        "title": "Reservasi orang liar",
+        "summary": "Bernard dan Lenina mengunjungi reservasi tempat cara hidup lama masih bertahan, dan bertemu John.",
+        "takeaway": "Perbedaan dunia membuka mata pada nilai yang hilang."
+      },
+      {
+        "title": "John di Dunia Baru",
+        "summary": "John, yang dibesarkan dengan Shakespeare, terkejut oleh masyarakat yang dangkal dan tanpa penderitaan yang bermakna.",
+        "takeaway": "Makna hidup sering lahir dari perjuangan."
+      },
+      {
+        "title": "Perdebatan dengan Mustapha Mond",
+        "summary": "John berdebat dengan pengendali dunia tentang seni, agama, kebebasan, dan hak untuk tidak bahagia.",
+        "takeaway": "Kebebasan mencakup hak untuk merasakan seluruh emosi."
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "category": "Sastra Klasik",
+    "summary": "Di masa depan ketika buku dilarang, Guy Montag bekerja sebagai pemadam yang justru membakar buku. Pertemuan dengan tetangga muda dan seorang profesor membuatnya mempertanyakan pekerjaannya dan masyarakat yang takut berpikir.",
+    "chapters": [
+      {
+        "title": "Kesenangan membakar",
+        "summary": "Montag menikmati pekerjaannya membakar buku, hingga bertemu Clarisse yang mengajukan pertanyaan sederhana tentang kebahagiaan.",
+        "takeaway": "Satu pertanyaan bisa mengguncang rutinitas."
+      },
+      {
+        "title": "Mildred dan layar dinding",
+        "summary": "Istri Montag tenggelam dalam hiburan layar dinding dan obat tidur, mencerminkan masyarakat yang menghindari kedalaman.",
+        "takeaway": "Hiburan tanpa henti bisa menumpulkan pikiran."
+      },
+      {
+        "title": "Perempuan tua dan buku",
+        "summary": "Seorang perempuan memilih terbakar bersama bukunya daripada menyerahkannya, mengguncang keyakinan Montag.",
+        "takeaway": "Ada orang yang rela berkorban demi gagasan."
+      },
+      {
+        "title": "Percakapan dengan Faber",
+        "summary": "Montag menemui mantan profesor Faber, yang menjelaskan bahwa nilai buku ada pada kualitas isi dan waktu untuk merenung.",
+        "takeaway": "Membaca memberi ruang untuk berpikir."
+      },
+      {
+        "title": "Pengkhianatan",
+        "summary": "Montag diburu oleh atasannya, Beatty, dan anjing mekanis setelah rahasianya terbongkar.",
+        "takeaway": "Mencari kebenaran bisa membawa risiko."
+      },
+      {
+        "title": "Orang-orang buku",
+        "summary": "Montag bergabung dengan kelompok pengembara yang menghafal buku agar isinya tetap hidup.",
+        "takeaway": "Pengetahuan bertahan lewat orang yang menjaganya."
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Hooked",
+    "author": "Nir Eyal",
+    "category": "Produk",
+    "summary": "Penjelasan tentang bagaimana produk membangun kebiasaan pengguna melalui siklus empat tahap: pemicu, aksi, imbalan yang beragam, dan investasi. Buku ini juga membahas tanggung jawab etis pembuat produk.",
+    "chapters": [
+      {
+        "title": "Zona kebiasaan",
+        "summary": "Produk yang dipakai karena kebiasaan tidak lagi membutuhkan iklan terus-menerus. Kebiasaan terbentuk saat produk menjadi solusi otomatis untuk kebutuhan tertentu.",
+        "takeaway": "Pahami kebutuhan yang ingin diselesaikan pengguna secara berulang."
+      },
+      {
+        "title": "Pemicu",
+        "summary": "Pemicu eksternal seperti notifikasi dapat memulai tindakan, tetapi tujuan akhirnya adalah pemicu internal berupa emosi atau rutinitas pengguna.",
+        "takeaway": "Hubungkan produk dengan pemicu internal pengguna."
+      },
+      {
+        "title": "Aksi",
+        "summary": "Agar tindakan terjadi, motivasi harus cukup, kemampuan harus mudah, dan pemicu harus hadir. Menyederhanakan langkah adalah cara paling efektif meningkatkan aksi.",
+        "takeaway": "Kurangi hambatan sekecil apa pun."
+      },
+      {
+        "title": "Imbalan yang beragam",
+        "summary": "Imbalan yang bisa ditebak cepat membosankan. Variasi dalam hadiah sosial, sumber daya, atau rasa pencapaian membuat rasa ingin tahu tetap hidup.",
+        "takeaway": "Berikan kepuasan yang tetap menyisakan rasa penasaran."
+      },
+      {
+        "title": "Investasi",
+        "summary": "Saat pengguna menyimpan data, konten, atau usaha ke dalam produk, nilai produk meningkat dan peluang kembali semakin besar. Investasi juga memuat pemicu berikutnya.",
+        "takeaway": "Buat pengguna menanam sesuatu yang bernilai bagi mereka."
+      },
+      {
+        "title": "Tanggung jawab pembuat kebiasaan",
+        "summary": "Teknik kebiasaan bisa membantu atau merugikan. Pembuat produk perlu bertanya apakah produknya benar-benar memperbaiki kehidupan pengguna.",
+        "takeaway": "Gunakan kekuatan kebiasaan secara etis."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "category": "Thriller Psikologis",
+    "summary": "Alicia Berenson, pelukis terkenal, menembak suaminya lima kali lalu berhenti bicara sama sekali. Psikoterapis Theo Faber terobsesi membuatnya bicara lagi, dan perlahan terapi itu membuka rahasia yang jauh lebih dekat dengannya daripada yang ia duga.",
+    "chapters": [
+      {
+        "title": "Keheningan setelah tembakan",
+        "summary": "Alicia ditemukan di samping tubuh suaminya dan sejak itu menolak mengucapkan sepatah kata pun. Diamnya menjadi teka-teki nasional sekaligus benteng yang tak bisa ditembus pengadilan maupun media.",
+        "takeaway": "Diam bisa menjadi bentuk perlawanan, bukan sekadar ketiadaan jawaban."
+      },
+      {
+        "title": "Terapis yang terobsesi",
+        "summary": "Theo Faber berhasil mendapat posisi di klinik tempat Alicia dirawat. Ia yakin mampu menembus keheningan itu, meski rekan-rekannya meragukan motif dan metodenya.",
+        "takeaway": "Rasa ingin menolong kadang menyembunyikan kebutuhan pribadi yang belum diakui."
+      },
+      {
+        "title": "Buku harian Alicia",
+        "summary": "Catatan harian Alicia memperlihatkan ketakutan, kecurigaan, dan perasaan diawasi sebelum tragedi terjadi. Setiap entri menambah lapisan pada pertanyaan mengapa ia membunuh.",
+        "takeaway": "Sudut pandang korban dan pelaku bisa berada dalam satu suara yang sama."
+      },
+      {
+        "title": "Luka masa kecil Theo",
+        "summary": "Kehidupan rumah tangga Theo dan trauma masa kecilnya mulai terkuak. Pembaca melihat bahwa sang terapis pun membawa luka yang belum selesai.",
+        "takeaway": "Orang yang tampak paling tenang sering menyimpan cerita paling gelap."
+      },
+      {
+        "title": "Potret Alcestis",
+        "summary": "Lukisan terakhir Alicia menyimpan petunjuk yang selama ini terlewat. Simbol dalam kanvas itu berbicara lebih jujur daripada kata-kata yang tak pernah keluar.",
+        "takeaway": "Karya seni bisa menjadi pengakuan ketika lidah memilih bungkam."
+      },
+      {
+        "title": "Kebenaran yang membalik cerita",
+        "summary": "Pengungkapan akhir mengubah cara membaca seluruh kisah. Kepercayaan pembaca pada narator ikut dipertanyakan, dan keheningan Alicia mendapat makna baru.",
+        "takeaway": "Jangan terima sudut pandang tunggal sebagai kebenaran utuh."
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Shutter Island",
+    "author": "Dennis Lehane",
+    "category": "Thriller Psikologis",
+    "summary": "Marsekal Teddy Daniels datang ke rumah sakit jiwa di pulau terpencil untuk menyelidiki hilangnya seorang pasien. Badai, ingatan perang, dan perilaku staf membuat penyelidikan berubah menjadi pertanyaan tentang kewarasan Teddy sendiri.",
+    "chapters": [
+      {
+        "title": "Tiba di pulau",
+        "summary": "Teddy dan rekannya Chuck tiba di Ashecliffe, rumah sakit untuk pasien kriminal. Aturan ketat dan suasana tertutup langsung terasa menekan.",
+        "takeaway": "Tempat yang dirancang untuk mengurung juga bisa mengurung penyelidiknya."
+      },
+      {
+        "title": "Pasien yang lenyap",
+        "summary": "Rachel Solando hilang dari sel yang terkunci. Petunjuk yang ditinggalkannya terasa seperti teka-teki pribadi untuk Teddy.",
+        "takeaway": "Pesan samar sering ditujukan kepada orang yang belum siap membacanya."
+      },
+      {
+        "title": "Mimpi dan perang",
+        "summary": "Teddy dihantui mimpi tentang istrinya Dolores dan pengalaman di kamp konsentrasi. Masa lalu itu menyusup ke setiap langkah penyelidikan.",
+        "takeaway": "Trauma yang tidak diolah akan mencari bentuk dalam kehidupan sekarang."
+      },
+      {
+        "title": "Badai menutup jalan pulang",
+        "summary": "Badai memutus akses pulau. Teddy semakin curiga ada eksperimen rahasia dan konspirasi di balik dinding rumah sakit.",
+        "takeaway": "Ketika jalan keluar tertutup, pikiran mulai menyusun ancaman sendiri."
+      },
+      {
+        "title": "Bangsal yang paling dijaga",
+        "summary": "Penyelidikan mengarah ke bangsal terlarang. Teddy merasa semakin dekat dengan kebenaran sekaligus semakin terasing dari rekannya.",
+        "takeaway": "Mencari kebenaran bisa berarti mendekati sesuatu yang ingin dilupakan diri sendiri."
+      },
+      {
+        "title": "Siapa yang sedang diselidiki",
+        "summary": "Pengungkapan akhir mengubah identitas dan tujuan seluruh perjalanan. Pembaca diajak menilai ulang ingatan, nama, dan peran setiap tokoh.",
+        "takeaway": "Kadang pikiran menciptakan cerita agar kenyataan yang lebih menyakitkan tidak perlu dihadapi."
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "The Girl with the Dragon Tattoo",
+    "author": "Stieg Larsson",
+    "category": "Misteri & Kejahatan",
+    "summary": "Jurnalis Mikael Blomkvist disewa keluarga Vanger untuk menyelidiki hilangnya Harriet empat puluh tahun lalu. Ia dibantu peretas Lisbeth Salander, dan penyelidikan keluarga itu membuka kekerasan, rahasia, serta kejahatan yang dikubur rapat.",
+    "chapters": [
+      {
+        "title": "Blomkvist setelah kekalahan",
+        "summary": "Mikael kalah dalam kasus pencemaran nama baik dan kariernya goyah. Tawaran Henrik Vanger memberinya pekerjaan sekaligus jalan untuk memulihkan diri.",
+        "takeaway": "Kegagalan publik bisa menjadi awal penyelidikan yang lebih besar."
+      },
+      {
+        "title": "Lisbeth yang diawasi",
+        "summary": "Lisbeth hidup di bawah pengawasan wali dan sistem yang pernah menyakitinya. Kecerdasannya di dunia digital membuatnya berbahaya bagi orang yang meremehkannya.",
+        "takeaway": "Orang yang diremehkan sering melihat celah yang tidak dilihat orang lain."
+      },
+      {
+        "title": "Hilangnya Harriet",
+        "summary": "Foto lama dan daftar nama membawa Mikael pada teka-teki keluarga Vanger. Setiap anggota keluarga punya alasan untuk menyembunyikan sesuatu.",
+        "takeaway": "Sejarah keluarga sering tersimpan di benda-benda yang dianggap biasa."
+      },
+      {
+        "title": "Kerja sama yang canggung",
+        "summary": "Mikael dan Lisbeth mulai bekerja bersama meski saling curiga. Keterampilan mereka saling melengkapi dalam menelusuri arsip dan data.",
+        "takeaway": "Kepercayaan dibangun dari tindakan, bukan dari kesan pertama."
+      },
+      {
+        "title": "Kekerasan yang tersembunyi",
+        "summary": "Penyelidikan mengungkap pola kekerasan terhadap perempuan yang berlangsung lama. Misteri lama berubah menjadi ancaman yang masih hidup.",
+        "takeaway": "Kejahatan yang ditutup-tutupi cenderung berulang."
+      },
+      {
+        "title": "Kebenaran dan balasan",
+        "summary": "Kasus Harriet terurai, dan Lisbeth mengambil jalannya sendiri untuk menghadapi orang yang menyalahgunakan kuasa. Novel ini menautkan misteri klasik dengan kritik sosial.",
+        "takeaway": "Membongkar rahasia tidak otomatis memulihkan keadilan, tetapi bisa menghentikan kebohongan."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Mindhunter",
+    "author": "John E. Douglas & Mark Olshaker",
+    "category": "Psikologi Kriminal",
+    "summary": "John Douglas menceritakan awal unit ilmu perilaku FBI dan wawancara dengan pelaku kejahatan berantai. Buku ini menjelaskan bagaimana pola kejahatan, tempat kejadian, dan wawancara dipakai untuk memahami serta menangkap pelaku.",
+    "chapters": [
+      {
+        "title": "Awal profiling",
+        "summary": "Douglas masuk ke dunia yang saat itu belum punya metode baku untuk membaca pelaku dari jejak kejahatan. Ia belajar dari wawancara langsung di penjara.",
+        "takeaway": "Memahami pelaku dimulai dari mendengarkan pola, bukan dari mitos."
+      },
+      {
+        "title": "Tempat kejadian berbicara",
+        "summary": "Kondisi korban, lokasi, dan cara kejahatan dilakukan memberi petunjuk tentang kepribadian pelaku. TKP yang rapi atau kacau dibaca secara berbeda.",
+        "takeaway": "Cara sebuah kejahatan dilakukan mencerminkan siapa pelakunya."
+      },
+      {
+        "title": "Wawancara di balik jeruji",
+        "summary": "Douglas dan rekannya mewawancarai narapidana untuk menguji dugaan. Mereka harus membangun percakapan tanpa kehilangan kendali.",
+        "takeaway": "Wawancara yang baik mencari pola pikir, bukan sekadar pengakuan."
+      },
+      {
+        "title": "Kasus yang membentuk metode",
+        "summary": "Beberapa kasus besar dipakai untuk menunjukkan bagaimana profil membantu penyidik mempersempit pencarian. Kesalahan juga menjadi pelajaran.",
+        "takeaway": "Profil adalah alat bantu, bukan bukti yang berdiri sendiri."
+      },
+      {
+        "title": "Motif dan fantasi",
+        "summary": "Buku ini membahas bagaimana fantasi berulang dapat mendahului kejahatan. Memahami motif membantu memprediksi perilaku berikutnya.",
+        "takeaway": "Pola yang berulang lebih penting daripada satu tindakan tunggal."
+      },
+      {
+        "title": "Batas pekerjaan ini",
+        "summary": "Douglas juga menulis tentang beban mental menghadapi kejahatan kejam. Pekerjaan memahami kegelapan menuntut batas agar penyidik tetap utuh.",
+        "takeaway": "Empati pada korban harus dijaga tanpa membiarkan pekerjaan menghapus kemanusiaan diri."
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "The Da Vinci Code",
+    "author": "Dan Brown",
+    "category": "Misteri & Petualangan",
+    "summary": "Simbolog Robert Langdon dipanggil ke Louvre setelah kurator Jacques Saunière dibunuh dan meninggalkan pesan tersandi. Bersama Sophie Neveu, ia menelusuri simbol, karya seni, dan rahasia sejarah yang diburu banyak pihak.",
+    "chapters": [
+      {
+        "title": "Pesan di Louvre",
+        "summary": "Tubuh Saunière ditemukan dalam pose yang meniru gambar terkenal. Angka dan tulisan yang nyaris tak terlihat menjadi awal teka-teki.",
+        "takeaway": "Pesan yang disamarkan sering ditujukan kepada orang yang tahu cara melihat."
+      },
+      {
+        "title": "Sophie dan cryptex",
+        "summary": "Sophie membantu Langdon menghindari tuduhan. Mereka menemukan cryptex yang hanya terbuka dengan kata sandi yang tepat.",
+        "takeaway": "Teka-teki berlapis menuntut kesabaran, bukan hanya kecerdasan."
+      },
+      {
+        "title": "Simbol dalam seni",
+        "summary": "Lukisan dan arsitektur dibaca sebagai pembawa pesan tersembunyi. Langdon menjelaskan bagaimana simbol bertahan melintasi zaman.",
+        "takeaway": "Karya yang terkenal bisa menyimpan makna yang tidak diajarkan secara terbuka."
+      },
+      {
+        "title": "Perburuan lintas kota",
+        "summary": "Langdon dan Sophie berpindah dari Paris ke tempat lain sambil dikejar polisi dan pihak yang ingin merebut rahasia.",
+        "takeaway": "Dalam pelarian, sekutu harus dipilih dengan cepat dan hati-hati."
+      },
+      {
+        "title": "Sejarah yang diperdebatkan",
+        "summary": "Novel memperkenalkan teori tentang gereja, perempuan, dan catatan sejarah yang disembunyikan. Ketegangan muncul antara iman, kuasa, dan pengetahuan.",
+        "takeaway": "Sejarah yang ditulis pemenang selalu layak ditanya ulang."
+      },
+      {
+        "title": "Makam dan pengungkapan",
+        "summary": "Jejak terakhir mengarah pada identitas Sophie dan rahasia yang dijaga keluarganya. Penyelesaian mengikat teka-teki pribadi dengan misteri yang lebih besar.",
+        "takeaway": "Pencarian besar sering berakhir pada pertanyaan tentang asal-usul diri."
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Angels & Demons",
+    "author": "Dan Brown",
+    "category": "Misteri & Petualangan",
+    "summary": "Robert Langdon dipanggil ke CERN setelah seorang ilmuwan dibunuh dan sebuah zat berbahaya dicuri. Simbol Illuminati muncul kembali, dan Langdon bersama Vittoria Vetra berpacu dengan waktu di Roma sebelum bencana terjadi.",
+    "chapters": [
+      {
+        "title": "Pembunuhan di CERN",
+        "summary": "Langdon melihat tanda yang mengingatkan pada persaudaraan lama. Ilmu pengetahuan modern bertemu ancaman yang berakar pada konflik lama dengan agama.",
+        "takeaway": "Simbol lama bisa dihidupkan kembali untuk tujuan baru."
+      },
+      {
+        "title": "Antimateri yang hilang",
+        "summary": "Vittoria menjelaskan bahwa antimateri curian dapat meledak jika wadahnya kehabisan daya. Hitung mundur menjadi mesin ketegangan cerita.",
+        "takeaway": "Ancaman yang tidak terlihat bisa menjadi yang paling mendesak."
+      },
+      {
+        "title": "Jalan Pencerahan",
+        "summary": "Petunjuk mengarah ke jalur patung dan gereja di Roma. Langdon membaca seni sebagai peta.",
+        "takeaway": "Kota tua dapat dibaca seperti naskah jika kita mengenali tandanya."
+      },
+      {
+        "title": "Empat elemen",
+        "summary": "Setiap tahap pencarian terkait elemen dan lokasi yang dipilih dengan cermat. Korban berikutnya selalu menjadi petunjuk berikutnya.",
+        "takeaway": "Pola yang kejam tetap bisa dipelajari untuk mencegah korban selanjutnya."
+      },
+      {
+        "title": "Vatikan dalam krisis",
+        "summary": "Cerita berlangsung saat Vatikan bersiap memilih pemimpin baru. Ketegangan politik dan spiritual memperumit penyelidikan.",
+        "takeaway": "Krisis lembaga sering membuka perebutan kuasa di dalamnya."
+      },
+      {
+        "title": "Siapa dalang sebenarnya",
+        "summary": "Langdon menyadari bahwa konflik yang tampak jelas mungkin direkayasa. Akhir cerita mempertanyakan siapa yang paling diuntungkan oleh kekacauan.",
+        "takeaway": "Jangan berhenti pada musuh yang paling mudah ditunjuk."
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "I Am Legend",
+    "author": "Richard Matheson",
+    "category": "Horor",
+    "summary": "Robert Neville adalah satu-satunya manusia yang tampaknya masih hidup di Los Angeles setelah wabah mengubah orang lain menjadi makhluk mirip vampir. Pada siang hari ia berburu dan memperkuat rumahnya; pada malam hari makhluk-makhluk itu mengepungnya, sementara ia mencari penjelasan ilmiah dan cara untuk tetap waras.",
+    "chapters": [
+      {
+        "title": "Siang yang Sepi",
+        "summary": "Neville menjalani rutinitas: memperbaiki kerusakan, mencari persediaan, dan menghindari malam. Kesunyian kota menjadi musuh yang sama beratnya dengan makhluk di luar.",
+        "takeaway": "Kesendirian yang panjang dapat mengikis kewarasan."
+      },
+      {
+        "title": "Malam di Balik Jendela",
+        "summary": "Setiap malam para makhluk memanggil dan mencoba masuk. Neville bertahan dengan bawang putih, cermin, dan pertahanan rumah, sambil menahan kenangan keluarganya.",
+        "takeaway": "Rutinitas bertahan hidup memberi struktur pada hari yang penuh takut."
+      },
+      {
+        "title": "Mencari Penyebab",
+        "summary": "Neville mempelajari bakteri dan legenda vampir untuk memahami wabah. Ia mencoba menjelaskan secara ilmiah apa yang dulu dianggap takhayul.",
+        "takeaway": "Pengetahuan memberi rasa kendali, meski tidak selalu memberi jawaban lengkap."
+      },
+      {
+        "title": "Anjing dan Harapan",
+        "summary": "Neville melihat seekor anjing dan berusaha mendekatinya. Harapan akan teman hidup membuatnya rapuh ketika harapan itu hilang.",
+        "takeaway": "Harapan kecil dapat menjadi alasan untuk terus bertahan."
+      },
+      {
+        "title": "Ruth",
+        "summary": "Seorang perempuan muncul dan membuat Neville curiga sekaligus berharap. Pertemuan itu mengubah pemahamannya tentang siapa yang tersisa di dunia.",
+        "takeaway": "Kepercayaan menjadi sulit setelah terlalu lama hidup dalam ancaman."
+      },
+      {
+        "title": "Legenda Baru",
+        "summary": "Neville menyadari bahwa dunia telah berubah dan bahwa ia sendiri mungkin menjadi sosok yang ditakuti oleh tatanan baru. Akhir cerita membalik arti kata 'monster'.",
+        "takeaway": "Siapa yang disebut monster bergantung pada siapa yang bertahan dan bercerita."
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "World War Z",
+    "author": "Max Brooks",
+    "category": "Horor",
+    "summary": "Novel ini berbentuk kumpulan wawancara dengan para penyintas perang dunia melawan zombie. Dari awal wabah yang diremehkan hingga pertempuran besar dan pemulihan, cerita ini memotret bagaimana negara, tentara, dan orang biasa merespons krisis global.",
+    "chapters": [
+      {
+        "title": "Peringatan yang Diabaikan",
+        "summary": "Para saksi menceritakan kasus-kasus awal infeksi yang dianggap aneh atau ditutupi. Dunia terlambat menyadari bahwa ancaman itu menyebar.",
+        "takeaway": "Krisis besar sering dimulai dari tanda yang dianggap kecil."
+      },
+      {
+        "title": "Kepanikan Besar",
+        "summary": "Ketika wabah tidak bisa lagi disembunyikan, jutaan orang melarikan diri. Kepanikan, rumor, dan keputusan buruk memperburuk keadaan.",
+        "takeaway": "Ketakutan massal dapat lebih merusak daripada ancaman itu sendiri."
+      },
+      {
+        "title": "Bertahan di Berbagai Penjuru",
+        "summary": "Wawancara memperlihatkan pengalaman dari berbagai negara: pengungsian, pertahanan, dan pilihan moral yang sulit. Tidak ada satu cara bertahan yang berlaku untuk semua.",
+        "takeaway": "Setiap masyarakat merespons bencana sesuai sejarah dan sumber dayanya."
+      },
+      {
+        "title": "Perang yang Berubah",
+        "summary": "Militer belajar bahwa taktik lama tidak selalu berhasil melawan musuh yang tidak takut. Mereka menyesuaikan strategi, senjata, dan cara bertempur.",
+        "takeaway": "Menghadapi ancaman baru menuntut keberanian mengubah cara lama."
+      },
+      {
+        "title": "Manusia di Balik Laporan",
+        "summary": "Kisah individu menunjukkan kehilangan, keberanian, dan rasa bersalah para penyintas. Perang ini bukan hanya soal pertempuran, tetapi juga soal apa yang tersisa dari kemanusiaan.",
+        "takeaway": "Di balik angka korban selalu ada cerita manusia."
+      },
+      {
+        "title": "Dunia Setelah Perang",
+        "summary": "Setelah zombie berhasil didesak mundur, dunia mulai membangun kembali. Para penyintas merenungkan pelajaran tentang kesiapan, kerja sama, dan harga kemenangan.",
+        "takeaway": "Pemulihan menuntut ingatan yang jujur atas kesalahan masa lalu."
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "category": "Horor Gotik",
+    "summary": "Victor Frankenstein, seorang ilmuwan muda, berhasil menciptakan makhluk hidup dari bagian-bagian tubuh, lalu meninggalkannya karena ngeri pada ciptaannya sendiri. Makhluk yang ditolak itu belajar, menderita, dan akhirnya menuntut tanggung jawab dari penciptanya, sehingga kisah ini menjadi renungan tentang ambisi, kesepian, dan akibat dari ilmu tanpa belas kasih.",
+    "chapters": [
+      {
+        "title": "Surat dari Utara",
+        "summary": "Kapten Walton menulis surat kepada saudara perempuannya tentang ekspedisi ke Kutub Utara. Di sana ia bertemu Victor Frankenstein yang kelelahan dan mulai menceritakan hidupnya.",
+        "takeaway": "Kisah besar sering dibuka oleh seseorang yang sedang mengejar batas dirinya."
+      },
+      {
+        "title": "Ambisi Victor",
+        "summary": "Victor tumbuh dengan rasa ingin tahu yang besar dan kemudian belajar di universitas. Ia terobsesi menemukan rahasia kehidupan dan mengabaikan keluarga serta kesehatannya demi percobaan itu.",
+        "takeaway": "Ambisi tanpa batas mudah berubah menjadi pengabaian terhadap orang lain."
+      },
+      {
+        "title": "Makhluk yang Ditinggalkan",
+        "summary": "Victor berhasil memberi kehidupan, tetapi langsung melarikan diri karena takut pada hasil karyanya. Makhluk itu terbangun sendirian, tanpa nama, tanpa bimbingan, dan tanpa tempat di dunia manusia.",
+        "takeaway": "Mencipta sesuatu berarti juga bertanggung jawab atas apa yang diciptakan."
+      },
+      {
+        "title": "Pendidikan di Pinggir Masyarakat",
+        "summary": "Makhluk itu mengamati sebuah keluarga dari kejauhan, belajar bahasa, dan membaca. Setiap usahanya untuk mendekati manusia dibalas dengan ketakutan dan kekerasan karena penampilannya.",
+        "takeaway": "Penolakan yang terus-menerus dapat mengubah kesedihan menjadi kemarahan."
+      },
+      {
+        "title": "Tuntutan kepada Pencipta",
+        "summary": "Makhluk itu menemukan Victor dan meminta agar ia dibuatkan pendamping agar tidak lagi sendirian. Victor setuju, lalu membatalkan janjinya, dan konflik di antara mereka berubah menjadi balas dendam.",
+        "takeaway": "Janji yang diingkari memperdalam luka yang sebenarnya masih bisa disembuhkan."
+      },
+      {
+        "title": "Pengejaran hingga Ujung Es",
+        "summary": "Tragedi menimpa orang-orang yang dicintai Victor. Ia mengejar makhluk itu hingga ke wilayah es, tempat keduanya akhirnya berhadapan dengan akibat dari pilihan masing-masing.",
+        "takeaway": "Pelarian dari tanggung jawab tidak menghapus akibatnya."
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "The Silence of the Lambs",
+    "author": "Thomas Harris",
+    "category": "Thriller & Kejahatan",
+    "summary": "Agen FBI muda Clarice Starling diminta mewawancarai Dr. Hannibal Lecter, psikiater cerdas yang juga pembunuh berantai, demi menangkap pembunuh lain yang dikenal sebagai Buffalo Bill. Percakapan mereka menjadi duel psikologis yang berbahaya.",
+    "chapters": [
+      {
+        "title": "Tugas pertama Clarice",
+        "summary": "Clarice dikirim ke rumah sakit jiwa untuk mendapatkan profil dari Lecter. Ia harus menjaga profesionalisme di hadapan orang yang mampu membaca kelemahannya.",
+        "takeaway": "Ketenangan adalah perlindungan ketika berhadapan dengan manipulator."
+      },
+      {
+        "title": "Aturan percakapan dengan Lecter",
+        "summary": "Lecter hanya mau bicara jika ada pertukaran. Ia meminta Clarice membuka sebagian masa lalunya sebagai imbalan petunjuk.",
+        "takeaway": "Informasi yang diberikan selalu punya harga."
+      },
+      {
+        "title": "Jejak Buffalo Bill",
+        "summary": "Korban-korban baru membuat waktu terasa mendesak. Clarice menelusuri bukti forensik dan pola korban untuk memahami pelaku.",
+        "takeaway": "Detail kecil pada tempat kejadian bisa membuka kebiasaan pelaku."
+      },
+      {
+        "title": "Masa lalu Clarice",
+        "summary": "Kenangan tentang ayahnya dan domba-domba yang menjerit muncul sebagai luka yang mendorongnya menyelamatkan orang lain.",
+        "takeaway": "Motivasi terdalam sering lahir dari ketidakberdayaan masa kecil."
+      },
+      {
+        "title": "Permainan identitas",
+        "summary": "Petunjuk Lecter mengarah pada hubungan, nama, dan kebiasaan yang tersembunyi. Clarice belajar memisahkan bantuan yang berguna dari jebakan.",
+        "takeaway": "Bantuan dari orang berbahaya tetap bisa benar, tetapi tidak pernah gratis."
+      },
+      {
+        "title": "Konfrontasi dan akibatnya",
+        "summary": "Penyelamatan dan penangkapan terjadi dengan ketegangan tinggi, sementara Lecter menjalankan rencananya sendiri. Hubungan Clarice dan Lecter meninggalkan jejak yang tidak selesai.",
+        "takeaway": "Memahami pikiran gelap menuntut kewaspadaan agar tidak ikut terseret."
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Gone Girl",
+    "author": "Gillian Flynn",
+    "category": "Thriller Psikologis",
+    "summary": "Pada hari ulang tahun pernikahan kelima, Amy Dunne menghilang. Suaminya, Nick, menjadi tersangka utama ketika buku harian Amy dan petunjuk berburu harta memperlihatkan pernikahan yang jauh dari sempurna.",
+    "chapters": [
+      {
+        "title": "Hari Amy menghilang",
+        "summary": "Nick pulang dan menemukan tanda pergulatan di rumah. Polisi, media, dan tetangga mulai membentuk cerita tentang suami yang bersalah.",
+        "takeaway": "Citra publik bisa terbentuk sebelum fakta terkumpul."
+      },
+      {
+        "title": "Buku harian Amy",
+        "summary": "Entri harian Amy menggambarkan ketakutan dan perubahan Nick. Narasi ini mengarahkan simpati pembaca sekaligus membangun tuduhan.",
+        "takeaway": "Catatan pribadi bisa ditulis untuk dibaca orang lain."
+      },
+      {
+        "title": "Nick di bawah sorotan",
+        "summary": "Nick berusaha tampak kooperatif, tetapi setiap ekspresi wajahnya dinilai. Tekanan media membuat kebenaran semakin sulit dibedakan dari penampilan.",
+        "takeaway": "Dalam krisis, penampilan sering dinilai lebih keras daripada bukti."
+      },
+      {
+        "title": "Jejak berburu harta",
+        "summary": "Petunjuk ulang tahun pernikahan membawa Nick ke tempat-tempat bermakna. Permainan itu terasa seperti pesan dari Amy yang masih hidup.",
+        "takeaway": "Hadiah dan permainan bisa menjadi cara mengendalikan orang lain."
+      },
+      {
+        "title": "Suara yang berbalik",
+        "summary": "Bagian cerita dari sudut lain membongkar rencana yang disusun dengan sangat teliti. Pembaca dipaksa menilai ulang semua yang sudah dipercaya.",
+        "takeaway": "Narator yang fasih belum tentu narator yang jujur."
+      },
+      {
+        "title": "Pernikahan sebagai panggung",
+        "summary": "Akhir novel memperlihatkan hubungan yang bertahan lewat manipulasi, citra, dan saling ketergantungan. Tidak ada kemenangan yang bersih.",
+        "takeaway": "Hubungan yang dibangun di atas peran palsu sulit menemukan jalan keluar."
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "The Gift of Fear",
+    "author": "Gavin de Becker",
+    "category": "Psikologi & Kewaspadaan",
+    "summary": "Pakar keamanan Gavin de Becker menjelaskan bahwa rasa takut sejati adalah sinyal perlindungan, bukan kelemahan. Buku ini mengajarkan cara membaca tanda bahaya pada orang asing maupun orang dekat sebelum kekerasan terjadi.",
+    "chapters": [
+      {
+        "title": "Takut sebagai hadiah",
+        "summary": "Ketakutan yang muncul tiba-tiba sering berasal dari pengamatan bawah sadar. De Becker membedakan rasa takut yang berguna dari kekhawatiran yang hanya menguras tenaga.",
+        "takeaway": "Percayai rasa tidak nyaman yang muncul tanpa alasan yang jelas."
+      },
+      {
+        "title": "Sinyal sebelum kekerasan",
+        "summary": "Banyak pelaku memberi tanda sebelum bertindak. Tanda itu bisa berupa pemaksaan bantuan, terlalu akrab, atau menolak penolakan.",
+        "takeaway": "Orang yang memaksa kebaikan sering sedang menguji batas."
+      },
+      {
+        "title": "Penolakan yang tegas",
+        "summary": "Korban sering ragu menolak karena takut dianggap kasar. Buku ini menekankan bahwa kesopanan tidak lebih penting daripada keselamatan.",
+        "takeaway": "Kamu tidak wajib ramah kepada orang yang membuatmu tidak aman."
+      },
+      {
+        "title": "Kekerasan dalam hubungan",
+        "summary": "Ancaman dari pasangan atau mantan punya pola yang bisa dikenali, termasuk kecemburuan ekstrem dan upaya mengendalikan.",
+        "takeaway": "Janji untuk berubah tidak menggantikan perubahan perilaku yang nyata."
+      },
+      {
+        "title": "Ancaman di tempat kerja dan publik",
+        "summary": "De Becker membahas tanda peringatan di lingkungan kerja dan kasus tokoh publik. Pencegahan lebih efektif daripada reaksi setelah kejadian.",
+        "takeaway": "Perhatikan perubahan perilaku yang mendadak dan menetap."
+      },
+      {
+        "title": "Hidup tanpa paranoia",
+        "summary": "Tujuannya bukan hidup dalam ketakutan terus-menerus, melainkan mengenali sinyal lalu bertindak tenang. Intuisi dilatih dengan pengalaman dan perhatian.",
+        "takeaway": "Kewaspadaan yang sehat memberi kebebasan, bukan kecemasan."
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Astrophysics for People in a Hurry",
+    "author": "Neil deGrasse Tyson",
+    "category": "Sains",
+    "summary": "Neil deGrasse Tyson merangkum kisah alam semesta secara singkat dan memikat: dentuman besar, lahirnya bintang, materi gelap, dan tempat manusia di kosmos. Buku ini cocok bagi pembaca sibuk yang ingin memahami asal-usul segala sesuatu.",
+    "chapters": [
+      {
+        "title": "Awal alam semesta",
+        "summary": "Alam semesta bermula dari keadaan yang sangat panas dan padat, lalu mengembang. Jejak awal itu masih bisa diamati oleh ilmuwan.",
+        "takeaway": "Kita bisa membaca sejarah kosmos dari cahaya."
+      },
+      {
+        "title": "Materi dan energi gelap",
+        "summary": "Sebagian besar alam semesta tidak terlihat. Materi gelap dan energi gelap disimpulkan dari pengaruhnya terhadap gerak galaksi dan pengembangan ruang.",
+        "takeaway": "Yang tak terlihat tetap bisa diketahui lewat akibatnya."
+      },
+      {
+        "title": "Bintang sebagai dapur unsur",
+        "summary": "Unsur seperti karbon dan oksigen ditempa di dalam bintang. Ketika bintang mati, unsur itu tersebar dan menjadi bahan planet serta makhluk hidup.",
+        "takeaway": "Kita terbuat dari debu bintang."
+      },
+      {
+        "title": "Galaksi dan skala",
+        "summary": "Galaksi berisi miliaran bintang, dan alam semesta berisi miliaran galaksi. Skala ini mengajak kita rendah hati.",
+        "takeaway": "Bumi kecil, tetapi rasa ingin tahu kita besar."
+      },
+      {
+        "title": "Planet dan kehidupan",
+        "summary": "Planet terbentuk dari piringan debu di sekitar bintang muda. Syarat kehidupan bergantung pada jarak, air, dan kestabilan.",
+        "takeaway": "Kehidupan butuh kondisi yang pas."
+      },
+      {
+        "title": "Melihat dengan rasa takjub",
+        "summary": "Tyson menutup dengan ajakan memandang langit sebagai bagian dari diri kita. Sains dan kekaguman bisa berjalan bersama.",
+        "takeaway": "Takjub adalah awal dari ilmu."
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Surely You're Joking, Mr. Feynman!",
+    "author": "Richard P. Feynman",
+    "category": "Biografi",
+    "summary": "Kumpulan kisah jenaka fisikawan Richard Feynman: membuka brankas, bermain bongo, belajar menggambar, dan bekerja pada proyek besar. Di balik kelucuan itu ada rasa ingin tahu yang luar biasa dan kejujuran dalam berpikir.",
+    "chapters": [
+      {
+        "title": "Anak yang suka memperbaiki radio",
+        "summary": "Sejak kecil Feynman senang membongkar radio dan mencari tahu cara kerjanya. Kebiasaan memperbaiki menumbuhkan pemahaman.",
+        "takeaway": "Coba pahami cara sesuatu bekerja."
+      },
+      {
+        "title": "Membuka kunci dan teka-teki",
+        "summary": "Feynman gemar memecahkan kunci dan teka-teki sebagai permainan pikiran. Ia menikmati proses mencari pola.",
+        "takeaway": "Teka-teki melatih kesabaran berpikir."
+      },
+      {
+        "title": "Los Alamos dan tanggung jawab",
+        "summary": "Ia ikut proyek ilmiah besar saat muda. Kisahnya memperlihatkan kecerdasan sekaligus sisi manusiawi para ilmuwan.",
+        "takeaway": "Ilmu berjalan bersama tanggung jawab."
+      },
+      {
+        "title": "Menggambar dan musik",
+        "summary": "Feynman belajar menggambar dan bermain drum meski bukan ahlinya. Ia menikmati belajar hal baru tanpa takut terlihat pemula.",
+        "takeaway": "Tidak apa-apa menjadi pemula."
+      },
+      {
+        "title": "Mengajar dengan jelas",
+        "summary": "Baginya, memahami berarti mampu menjelaskan dengan sederhana. Jika penjelasan masih rumit, pemahaman belum utuh.",
+        "takeaway": "Paham sungguhan bisa dijelaskan dengan sederhana."
+      },
+      {
+        "title": "Jangan menipu diri sendiri",
+        "summary": "Feynman menekankan kejujuran ilmiah: kita adalah orang yang paling mudah kita tipu. Karena itu bukti harus diperiksa.",
+        "takeaway": "Jujurlah pada hasil, meski tidak sesuai harapan."
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Measure What Matters",
+    "author": "John Doerr",
+    "category": "Manajemen",
+    "summary": "John Doerr memperkenalkan OKR, sistem penetapan tujuan yang dipakai Intel dan Google. Dengan tujuan yang jelas dan hasil kunci yang terukur, organisasi dapat menyelaraskan kerja dan menjaga fokus.",
+    "chapters": [
+      {
+        "title": "Google bertemu OKR",
+        "summary": "Doerr membawa OKR dari Intel ke Google yang masih muda. Sistem ini membantu pendiri menyelaraskan ambisi besar dengan pekerjaan sehari-hari.",
+        "takeaway": "Tujuan besar perlu diterjemahkan menjadi hasil yang terukur."
+      },
+      {
+        "title": "Fokus dan komitmen",
+        "summary": "OKR memaksa organisasi memilih prioritas. Tujuan yang terlalu banyak membuat perhatian terpecah.",
+        "takeaway": "Pilih sedikit tujuan yang paling penting."
+      },
+      {
+        "title": "Keselarasan dan keterhubungan",
+        "summary": "Ketika tujuan dibagikan secara terbuka, tim melihat bagaimana pekerjaan mereka saling terkait. Transparansi mengurangi kerja yang tumpang tindih.",
+        "takeaway": "Buat tujuan terlihat oleh semua orang."
+      },
+      {
+        "title": "Pelacakan untuk pertanggungjawaban",
+        "summary": "OKR ditinjau secara berkala agar kemajuan terlihat dan hambatan bisa dibahas. Penilaian rutin menjaga tujuan tetap hidup.",
+        "takeaway": "Tinjau kemajuan secara teratur, bukan hanya di akhir."
+      },
+      {
+        "title": "Mendorong hal luar biasa",
+        "summary": "Tujuan yang menantang mendorong tim melampaui hasil biasa. Tidak tercapai sepenuhnya masih bisa berarti kemajuan besar.",
+        "takeaway": "Berani menetapkan tujuan yang membuat tim meregangkan kemampuan."
+      },
+      {
+        "title": "Budaya dan percakapan berkelanjutan",
+        "summary": "Tujuan saja tidak cukup tanpa percakapan rutin, umpan balik, dan pengakuan. Manajemen kinerja yang berkelanjutan menjaga orang tetap terlibat.",
+        "takeaway": "Padukan target dengan dialog yang manusiawi."
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Freakonomics",
+    "author": "Steven D. Levitt & Stephen J. Dubner",
+    "category": "Ekonomi",
+    "summary": "Ekonom Steven Levitt dan jurnalis Stephen Dubner memakai data untuk menjawab pertanyaan tak biasa tentang insentif, kecurangan, dan pilihan manusia. Buku ini menunjukkan bahwa di balik perilaku sehari-hari sering ada dorongan tersembunyi yang bisa diukur.",
+    "chapters": [
+      {
+        "title": "Insentif menggerakkan orang",
+        "summary": "Manusia merespons hadiah, hukuman, dan aturan. Memahami insentif membantu menjelaskan mengapa orang bertindak seperti itu.",
+        "takeaway": "Tanyakan: apa yang mendorong perilaku ini?"
+      },
+      {
+        "title": "Informasi yang tidak seimbang",
+        "summary": "Sering kali satu pihak tahu lebih banyak daripada pihak lain. Kesenjangan informasi bisa memengaruhi harga dan kepercayaan.",
+        "takeaway": "Siapa yang tahu lebih banyak?"
+      },
+      {
+        "title": "Kecurangan dan data",
+        "summary": "Pola angka yang tidak wajar bisa mengungkap kecurangan, misalnya pada ujian atau pertandingan. Data meninggalkan jejak.",
+        "takeaway": "Pola aneh layak diperiksa."
+      },
+      {
+        "title": "Nama dan harapan",
+        "summary": "Penulis membahas bagaimana nama dan lingkungan keluarga berkaitan dengan peluang hidup, sambil mengingatkan bahwa hubungan bukan selalu sebab.",
+        "takeaway": "Bedakan hubungan dan penyebab."
+      },
+      {
+        "title": "Kebijaksanaan umum yang keliru",
+        "summary": "Banyak anggapan populer ternyata tidak didukung data. Memeriksa bukti membuat kita lebih hati-hati pada cerita yang terdengar meyakinkan.",
+        "takeaway": "Uji anggapan dengan bukti."
+      },
+      {
+        "title": "Bertanya dengan cara berbeda",
+        "summary": "Freakonomics terkenal karena mengajukan pertanyaan yang jarang ditanyakan. Sudut pandang baru membuka jawaban baru.",
+        "takeaway": "Pertanyaan yang berbeda menghasilkan pemahaman baru."
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "1984",
+    "author": "George Orwell",
+    "category": "Cerita Bermakna",
+    "summary": "Novel distopia tentang negara totaliter yang mengawasi warganya, mengubah sejarah, dan mengendalikan bahasa serta pikiran.",
+    "chapters": [
+      {
+        "title": "Dunia yang diawasi",
+        "summary": "Winston Smith hidup di bawah pengawasan Partai dan sosok Big Brother. Layar pengawas hadir di mana-mana.",
+        "takeaway": "Kebebasan berpikir rapuh ketika pengawasan tanpa batas."
+      },
+      {
+        "title": "Mengubah kebenaran",
+        "summary": "Winston bekerja menulis ulang berita lama agar sesuai dengan versi Partai. Kebenaran menjadi alat kekuasaan.",
+        "takeaway": "Jaga ingatan dan fakta dari manipulasi."
+      },
+      {
+        "title": "Pemberontakan diam-diam",
+        "summary": "Winston mulai menulis buku harian, sebuah tindakan kecil yang dianggap kejahatan.",
+        "takeaway": "Keberanian sering dimulai dari pikiran yang jujur."
+      },
+      {
+        "title": "Cinta sebagai perlawanan",
+        "summary": "Hubungannya dengan Julia menjadi ruang pribadi yang menentang kendali Partai.",
+        "takeaway": "Hubungan manusiawi bisa menjadi bentuk kebebasan."
+      },
+      {
+        "title": "Harapan palsu dan penyiksaan",
+        "summary": "Kepercayaan pada O'Brien berujung pengkhianatan. Di Kementerian Cinta, Winston dipaksa melepaskan keyakinannya.",
+        "takeaway": "Kekuasaan yang mutlak berusaha menguasai batin."
+      },
+      {
+        "title": "Peringatan untuk kita",
+        "summary": "Novel ini mengingatkan bahaya propaganda, bahasa yang dimiskinkan, dan kepatuhan tanpa pertanyaan.",
+        "takeaway": "Tetap kritis terhadap informasi dan bahasa yang dipakai."
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "category": "Cerita Bermakna",
+    "summary": "Epos fiksi ilmiah tentang perebutan planet gurun Arrakis, satu-satunya sumber rempah yang menopang peradaban antarbintang.",
+    "chapters": [
+      {
+        "title": "Planet gurun",
+        "summary": "Arrakis keras dan mematikan, tetapi rempahnya membuat semua kekuatan berebut menguasainya.",
+        "takeaway": "Sumber daya langka selalu menarik perebutan kuasa."
+      },
+      {
+        "title": "Hadiah yang menjebak",
+        "summary": "Keluarga Atreides menerima kekuasaan atas Arrakis, yang ternyata adalah jebakan Kaisar dan keluarga Harkonnen.",
+        "takeaway": "Waspadai tawaran yang terlalu menguntungkan."
+      },
+      {
+        "title": "Pengkhianatan",
+        "summary": "Serangan dari dalam menjatuhkan Atreides. Paul dan ibunya melarikan diri ke gurun.",
+        "takeaway": "Ancaman bisa datang dari orang terdekat."
+      },
+      {
+        "title": "Hukum gurun",
+        "summary": "Bangsa Fremen hidup dengan menghargai setiap tetes air dan menyimpan kekuatan yang diremehkan.",
+        "takeaway": "Hormati kearifan mereka yang hidup di lingkungan keras."
+      },
+      {
+        "title": "Ramalan dan kekuasaan",
+        "summary": "Paul menjadi pemimpin Fremen dan dipandang sebagai juru selamat, sementara ia melihat bahaya di balik pengikutnya.",
+        "takeaway": "Waspadai pemujaan buta terhadap seorang pemimpin."
+      },
+      {
+        "title": "Kemenangan yang pahit",
+        "summary": "Paul merebut takhta, tetapi kemenangannya membuka jalan bagi perang besar.",
+        "takeaway": "Kemenangan pun memiliki harga yang harus ditimbang."
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "category": "Performa Tinggi",
+    "summary": "Kemampuan fokus tanpa gangguan pada pekerjaan yang menuntut pikiran semakin langka dan semakin berharga. Buku ini memberi cara melatih dan melindunginya.",
+    "chapters": [
+      {
+        "title": "Apa itu kerja mendalam",
+        "summary": "Kerja mendalam adalah fokus penuh pada tugas yang sulit. Lawannya adalah kerja dangkal yang mudah terganggu.",
+        "takeaway": "Bedakan pekerjaan yang menciptakan nilai dari sekadar sibuk."
+      },
+      {
+        "title": "Mengapa fokus makin langka",
+        "summary": "Kebiasaan selalu terhubung dan ukuran kesibukan yang keliru mengikis waktu untuk berpikir.",
+        "takeaway": "Lindungi blok waktu tanpa gangguan."
+      },
+      {
+        "title": "Bangun ritual fokus",
+        "summary": "Jadwal tetap, tempat khusus, dan aturan yang jelas membuat fokus lebih mudah dimulai.",
+        "takeaway": "Tentukan kapan dan di mana kamu akan bekerja mendalam."
+      },
+      {
+        "title": "Terima rasa bosan",
+        "summary": "Jika setiap jeda diisi ponsel, otak terbiasa mencari gangguan. Melatih jeda tanpa layar memperkuat perhatian.",
+        "takeaway": "Batasi penggunaan media sosial secara sadar."
+      },
+      {
+        "title": "Kurangi kerja dangkal",
+        "summary": "Membatasi rapat, surel, dan tugas remeh memberi ruang bagi pekerjaan utama.",
+        "takeaway": "Tetapkan batas waktu untuk pekerjaan administratif."
+      },
+      {
+        "title": "Akhiri hari dengan jelas",
+        "summary": "Ritual penutup membantu pikiran beristirahat sehingga esok hari bisa fokus kembali.",
+        "takeaway": "Tutup pekerjaan dengan mencatat langkah berikutnya."
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Zero to One",
+    "author": "Peter Thiel",
+    "category": "Bisnis & Kepemimpinan",
+    "summary": "Pandangan tentang membangun sesuatu yang benar-benar baru. Kemajuan sejati datang dari menciptakan hal yang belum ada, bukan sekadar meniru.",
+    "chapters": [
+      {
+        "title": "Dari nol ke satu",
+        "summary": "Menyalin yang sudah ada memperluas dunia secara horizontal. Menciptakan hal baru membawa lompatan vertikal.",
+        "takeaway": "Cari cara baru, bukan hanya versi yang sedikit lebih baik."
+      },
+      {
+        "title": "Persaingan dan monopoli",
+        "summary": "Persaingan ketat menggerus keuntungan, sedangkan perusahaan yang unik punya ruang untuk berinovasi jangka panjang.",
+        "takeaway": "Bangun keunggulan yang sulit ditiru."
+      },
+      {
+        "title": "Ciri bisnis yang tahan lama",
+        "summary": "Teknologi unggul, efek jaringan, skala ekonomi, dan merek yang kuat menjaga posisi sebuah bisnis.",
+        "takeaway": "Perkuat setidaknya satu keunggulan inti."
+      },
+      {
+        "title": "Mulai dari pasar kecil",
+        "summary": "Menguasai ceruk kecil lebih dulu lalu meluas lebih realistis daripada menyerang pasar besar sejak awal.",
+        "takeaway": "Kuasai satu kelompok pelanggan dengan sangat baik."
+      },
+      {
+        "title": "Berpikir mandiri",
+        "summary": "Kemajuan sering lahir dari keyakinan yang benar tetapi jarang disetujui orang lain.",
+        "takeaway": "Berani menguji gagasan yang tidak populer."
+      },
+      {
+        "title": "Fondasi dan pertanyaan kunci",
+        "summary": "Tim pendiri, waktu, distribusi, dan rencana jangka panjang menentukan apakah sebuah usaha bertahan.",
+        "takeaway": "Pastikan fondasi dan cara menjangkau pelanggan sudah jelas."
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Can't Hurt Me",
+    "author": "David Goggins",
+    "category": "Performa Tinggi",
+    "summary": "Kisah seorang pria yang bangkit dari masa kecil yang berat dan membentuk ketahanan mental lewat disiplin ekstrem.",
+    "chapters": [
+      {
+        "title": "Masa lalu yang berat",
+        "summary": "Goggins tumbuh di tengah kekerasan dan kesulitan belajar. Ia memutuskan bahwa masa lalu tidak harus menentukan masa depan.",
+        "takeaway": "Masa lalu menjelaskan, tetapi tidak harus mengurung."
+      },
+      {
+        "title": "Cermin kejujuran",
+        "summary": "Menghadapi diri sendiri secara jujur adalah awal perubahan. Ia menuliskan kekurangan dan target di depan cermin.",
+        "takeaway": "Jujurlah pada dirimu tentang posisi saat ini."
+      },
+      {
+        "title": "Aturan 40 persen",
+        "summary": "Saat merasa sudah habis tenaga, sering kali masih ada cadangan yang belum dipakai.",
+        "takeaway": "Jangan langsung berhenti pada rasa lelah pertama."
+      },
+      {
+        "title": "Toples kenangan",
+        "summary": "Mengingat keberhasilan masa lalu menjadi bahan bakar ketika tantangan terasa berat.",
+        "takeaway": "Simpan daftar kemenangan kecilmu."
+      },
+      {
+        "title": "Mengeraskan mental",
+        "summary": "Melakukan hal sulit secara rutin melatih pikiran agar tidak mudah menyerah.",
+        "takeaway": "Latih diri dengan tantangan kecil yang konsisten."
+      },
+      {
+        "title": "Mengambil alih keraguan",
+        "summary": "Keraguan orang lain dapat diubah menjadi dorongan untuk membuktikan kemampuan.",
+        "takeaway": "Jadikan keraguan sebagai bahan bakar, bukan penghalang."
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "The 48 Laws of Power",
+    "author": "Robert Greene",
+    "category": "Pikiran & Perilaku",
+    "summary": "Kumpulan pengamatan tentang dinamika kekuasaan dari berbagai kisah sejarah. Buku ini lebih berguna dibaca sebagai peta untuk mengenali permainan pengaruh di sekitar kita.",
+    "chapters": [
+      {
+        "title": "Membaca hierarki",
+        "summary": "Memahami posisi dan kepekaan orang yang berkuasa membantu menghindari konflik yang tidak perlu.",
+        "takeaway": "Pahami dinamika sebelum menonjolkan diri."
+      },
+      {
+        "title": "Reputasi dan perhatian",
+        "summary": "Reputasi memengaruhi cara orang memperlakukan kita, dan perhatian adalah sumber pengaruh.",
+        "takeaway": "Jaga nama baik lewat tindakan yang konsisten."
+      },
+      {
+        "title": "Menarik, bukan memaksa",
+        "summary": "Membuat orang lain datang dengan sendirinya sering lebih efektif daripada mengejar.",
+        "takeaway": "Bangun nilai yang membuat orang ingin mendekat."
+      },
+      {
+        "title": "Mengenali lawan",
+        "summary": "Mengamati motif dan pola perilaku orang lain membantu mengantisipasi langkah mereka.",
+        "takeaway": "Perhatikan tindakan, bukan hanya ucapan."
+      },
+      {
+        "title": "Waktu dan perencanaan",
+        "summary": "Kesabaran, perencanaan hingga akhir, dan keberanian di saat yang tepat menentukan hasil.",
+        "takeaway": "Rencanakan langkah akhir sebelum memulai."
+      },
+      {
+        "title": "Tahu kapan berhenti",
+        "summary": "Kemenangan yang berlebihan bisa berbalik menjadi kekalahan. Mengendalikan diri menjaga posisi.",
+        "takeaway": "Berhenti saat tujuan sudah tercapai."
+      }
+    ]
+  }
 ]

@@ -5,6 +5,7 @@ import { C, G, clamp, floorGlow, glowMat, group, halo, lerp, mesh, neon, pick, r
 import { Fx, Particles } from "./fx";
 import { UPGRADES, UpDef, UpId } from "./upgrades";
 import { sfx } from "./audio";
+import { AdaptiveState, liveMul } from "./adaptive";
 
 export type ModeId = "survivor" | "neko" | "boss";
 export const MODES: Record<ModeId, { name: string; short: string; dur: number; desc: string; color: string }> = {
@@ -28,7 +29,7 @@ export interface Hooks {
   end(win: boolean, stats: RunStats): void;
   banner(text: string, sub: string, color: string): void;
 }
-export interface RunStats { mode: ModeId; kills: number; level: number; combo: number; time: number; core: boolean; score: number }
+export interface RunStats { mode: ModeId; kills: number; level: number; combo: number; time: number; core: boolean; score: number; hits: number; maxHp: number; hp: number; bossLeft: number }
 
 export class Game {
   root = new THREE.Group();
@@ -70,8 +71,18 @@ export class Game {
   bossXp = 0;
   speed: number;
   dmgMul = 1;
+  adapt: AdaptiveState | null = null;
+  flow = 0;
+  liveToastCd = 0;
+  liveUpShown = false;
+  liveDownShown = false;
+  hits = 0;
 
-  constructor(public world: World, public mode: ModeId, public hooks: Hooks, public camera: THREE.PerspectiveCamera) {
+  /** Pengali tantangan langsung: skill tersimpan + flow saat ini. */
+  get ch() { return this.adapt ? liveMul(this.adapt, this.flow) : 1; }
+
+  constructor(public world: World, public mode: ModeId, public hooks: Hooks, public camera: THREE.PerspectiveCamera, adapt: AdaptiveState | null = null) {
+    this.adapt = adapt;
     world.scene.add(this.root);
     this.fx = new Fx(this.root);
     this.parts = new Particles(this.root);
@@ -128,7 +139,7 @@ export class Game {
 
   spawn(kind: EnemyKind, x: number, z: number) {
     const m = makeEnemy(kind, Math.floor(Math.random() * 2));
-    const scale = 1 + this.time / 45;
+    const scale = (1 + this.time / 45) * (0.85 + 0.15 * this.ch);
     const S = {
       slime: { hp: 20, r: 0.55, sp: 3.2, dmg: 8 },
       drone: { hp: 16, r: 0.5, sp: 5.4, dmg: 8 },
@@ -136,8 +147,10 @@ export class Game {
       mini: { hp: 550, r: 1.5, sp: 2.1, dmg: 16 },
       boss: { hp: 7500, r: 2.0, sp: 1.6, dmg: 20 },
     }[kind];
-    const hp = kind === "boss" || kind === "mini" ? S.hp : S.hp * scale;
-    const e: Enemy = { kind, m, x, z, hp, max: hp, r: S.r, sp: S.sp * rand(0.9, 1.1), dmg: S.dmg, t: rand(0, 10), flash: 0, kx: 0, kz: 0, orbitCd: 0, hop: rand(0, 1), dead: false, spawn: 0, dashHit: 0 };
+    const hp0 = kind === "boss" || kind === "mini" ? S.hp : S.hp * scale;
+    const bossK = kind === "boss" || kind === "mini" ? this.ch : 1;
+    const hp = hp0 * bossK;
+    const e: Enemy = { kind, m, x, z, hp, max: hp, r: S.r, sp: S.sp * rand(0.9, 1.1) * (0.9 + 0.1 * this.ch), dmg: Math.round(S.dmg * (0.75 + 0.25 * this.ch)), t: rand(0, 10), flash: 0, kx: 0, kz: 0, orbitCd: 0, hop: rand(0, 1), dead: false, spawn: 0, dashHit: 0 };
     m.root.position.set(x, 0, z);
     m.root.scale.setScalar(0.01);
     this.root.add(m.root);
@@ -337,6 +350,7 @@ export class Game {
       return;
     }
     this.hp -= d;
+    this.hits++;
     this.combo = 0;
     this.inv = 0.7;
     this.hurtFlash = 1;
@@ -356,7 +370,7 @@ export class Game {
       // any uncollected core still counts on victory
       if (this.gems.some((g) => g.core)) this.core = true;
     } else sfx.lose();
-    const stats: RunStats = { mode: this.mode, kills: this.kills, level: this.level, combo: this.bestCombo, time: this.time, core: this.core, score: this.score };
+    const stats: RunStats = { mode: this.mode, kills: this.kills, level: this.level, combo: this.bestCombo, time: this.time, core: this.core, score: this.score, hits: this.hits, maxHp: this.maxHp, hp: this.hp, bossLeft: this.boss ? Math.max(0, this.boss.hp / this.boss.max) : 0 };
     setTimeout(() => this.hooks.end(win, stats), win ? 1100 : 700);
   }
 
@@ -553,7 +567,7 @@ export class Game {
     }
     if (this.spawnT > 0) return;
     const cap = this.mode === "neko" ? 46 : 34;
-    this.spawnT = Math.max(0.35, (this.mode === "neko" ? 0.5 : 0.6) - t * 0.005);
+    this.spawnT = Math.max(0.3, ((this.mode === "neko" ? 0.5 : 0.6) - t * 0.005) / this.ch);
     if (this.enemies.length >= cap) return;
     const n = t < 10 ? 1 : 2 + Math.floor(t / 30);
     for (let i = 0; i < n; i++) {
@@ -564,6 +578,25 @@ export class Game {
   }
 
   update(dt: number) {
+    if (this.adapt && !this.over) {
+      const hpR = this.hp / this.maxHp;
+      const pace = this.dur ? clamp(this.time / this.dur, 0, 1) : clamp(1 - (this.boss ? this.boss.hp / this.boss.max : 1), 0, 1);
+      // dominasi: HP tinggi, jarang kena, kombo panjang; kesulitan: HP rendah atau sering kena
+      let target = (hpR - 0.55) * 1.6 + clamp(this.combo / 40, 0, 0.6) - clamp(this.hits / Math.max(6, this.time / 3), 0, 1) * 0.6;
+      if (this.time < 6) target *= 0.3;
+      target = clamp(target, -1, 1);
+      this.flow += (target - this.flow) * Math.min(1, dt * 0.35);
+      this.liveToastCd -= dt;
+      if (this.liveToastCd <= 0 && this.time > 10) {
+        if (this.flow > 0.6 && !this.liveUpShown && pace > 0.25) {
+          this.liveUpShown = true; this.liveToastCd = 8;
+          this.hooks.banner("Tingkat Adaptif Naik", "Kamu mendominasi — musuh sedikit lebih ganas!", "#ffc23a");
+        } else if (this.flow < -0.6 && !this.liveDownShown) {
+          this.liveDownShown = true; this.liveToastCd = 8;
+          this.hooks.banner("Santai saja!", "Musuh sedikit melambat — atur napas dan bangkit!", "#9dff3a");
+        }
+      }
+    }
     if (this.choosing) return;
     this.fx.update(dt);
     this.parts.update(dt);
@@ -694,7 +727,7 @@ export class Game {
         if (d < e.r + 2.5) s = 0;
         this.bossT -= dt;
         if (this.bossT <= 0 && e.spawn >= 1) {
-          this.bossT = e.kind === "boss" ? (e.hp < e.max / 2 ? 1.9 : 2.5) : 3.2;
+          this.bossT = (e.kind === "boss" ? (e.hp < e.max / 2 ? 1.9 : 2.5) : 3.2) / this.ch;
           if (e.kind === "boss") this.bossAttack(e);
           else { sfx.warn(); this.addZone("ring", this.px, this.pz, 0, 1.0, 2.6); }
         }

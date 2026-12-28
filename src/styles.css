@@ -230,3 +230,17 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .end.lose { overflow-y: auto; justify-content: flex-start; padding-top: max(28px, env(safe-area-inset-top)); }
 .end.lose > * { flex: none; }
 .reader-wrap { z-index: 8; }
+
+/* GB-106: badge & tingkat adaptif */
+.gh-badge { display: flex; width: max-content; margin-left: auto; margin-right: auto; align-items: center; gap: 7px; padding: 6px 12px; border-radius: 999px; font: 800 10.5px "Chakra Petch", sans-serif; letter-spacing: .2em; color: #eafcff; background: rgba(8,4,26,.62); border: 1px solid rgba(34,232,255,.55); box-shadow: 0 0 14px rgba(34,232,255,.25); margin-bottom: 8px; }
+.gh-badge i { width: 7px; height: 7px; border-radius: 50%; background: #ff4fd8; box-shadow: 0 0 8px #ff4fd8; }
+.adapt-chip { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding: 4px 11px; border-radius: 999px; font: 700 11px "Chakra Petch", sans-serif; letter-spacing: .08em; color: #ffe9a8; background: rgba(255,194,58,.12); border: 1px solid rgba(255,194,58,.45); }
+.adapt-chip i { width: 6px; height: 6px; border-radius: 50%; background: #ffc23a; box-shadow: 0 0 8px #ffc23a; }
+.adapt-note { width: 100%; max-width: 420px; margin: 6px 0 2px; padding: 9px 14px; border-radius: 14px; text-align: center; background: rgba(10,6,30,.78); border: 1px solid rgba(255,255,255,.16); animation: flip .45s .15s both; }
+.adapt-note b { display: block; font: 800 13px "Chakra Petch", sans-serif; letter-spacing: .12em; color: #fff; }
+.adapt-note span { display: block; margin-top: 2px; font-size: 12.5px; color: #dfe3ff; }
+.adapt-note small { display: block; margin-top: 3px; font-size: 10.5px; letter-spacing: .14em; color: #aeb6e8; }
+.adapt-note.up { border-color: rgba(255,194,58,.7); box-shadow: 0 0 16px rgba(255,194,58,.25); }
+.adapt-note.up b { color: #ffd86b; }
+.adapt-note.down { border-color: rgba(157,255,58,.55); box-shadow: 0 0 16px rgba(157,255,58,.18); }
+.adapt-note.down b { color: #c6ff8a; }

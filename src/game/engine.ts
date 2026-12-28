@@ -3,6 +3,7 @@ import { World } from "./world";
 import { Neko, Ronin } from "./chars";
 import { Game, Hooks, ModeId } from "./game";
 import { C, floorGlow, glowMat, mesh } from "./kit";
+import { AdaptiveState } from "./adaptive";
 
 export class Engine {
   renderer: THREE.WebGLRenderer;
@@ -53,12 +54,12 @@ export class Engine {
     this.camera.fov = this.game ? (p ? 58 : 50) : (p ? 55 : 45);
     this.camera.updateProjectionMatrix();
   }
-  start(mode: ModeId, hooks: Hooks) {
+  start(mode: ModeId, hooks: Hooks, adapt: AdaptiveState | null = null) {
     this.stop();
     this.menuGroup.visible = false;
     this.world.pad.visible = false;
     this.world.city.rotation.y = 0;
-    this.game = new Game(this.world, mode, hooks, this.camera);
+    this.game = new Game(this.world, mode, hooks, this.camera, adapt);
     this.setFov();
     this.game.placeCam(1);
     this.paused = false;

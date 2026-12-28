@@ -5,10 +5,12 @@ import { Game, MODES, ModeId, RunStats } from "./game/game";
 import { UPGRADES, UpDef } from "./game/upgrades";
 import { sfx } from "./game/audio";
 import { Icon } from "./ui/icons";
+import { AdaptResult, loadAdaptive, levelOf, recordRun } from "./game/adaptive";
 import { BOOKS, Book, Cover, Reader, Vault, loadUnlocked, saveUnlocked, unlockNext } from "./ui/books";
 
 type Hud = ReturnType<Game["hud"]>;
 type Screen = "menu" | "play" | "end";
+const ADAPT_KEY = "neo-tokyo-adaptive-v1";
 
 export default function App() {
   const cv = useRef<HTMLCanvasElement>(null);
@@ -26,6 +28,8 @@ export default function App() {
   const [vault, setVault] = useState(false);
   const [fresh, setFresh] = useState<number[]>([]);
   const [reading, setReading] = useState<Book | null>(null);
+  const [adapt, setAdapt] = useState<AdaptResult | null>(null);
+  const [adaptLv, setAdaptLv] = useState(() => levelOf(loadAdaptive(ADAPT_KEY)));
   const [joy, setJoy] = useState<{ x: number; y: number; dx: number; dy: number } | null>(null);
   const joyId = useRef<number | null>(null);
   const joyO = useRef({ x: 0, y: 0 });
@@ -69,10 +73,16 @@ export default function App() {
   const start = useCallback(() => {
     sfx.unlock(); sfx.click();
     setResult(null); setCards(null); setPaused(false); setBanner(null); setFresh([]);
+    setAdapt(null);
     const g = eng.current!.start(mode, {
       levelUp: () => { /* skill aktif otomatis; tidak ada modal, joystick tetap aktif */ },
       banner: (t, s, c) => setBanner({ t, s, c, k: performance.now() }),
       end: (win, st) => {
+        const progress = st.mode === "boss" ? 1 - st.bossLeft : Math.min(1, st.time / (MODES[st.mode].dur || 60));
+        const hpR = Math.max(0, st.hp / st.maxHp);
+        const perf = win ? Math.min(1, 0.35 + hpR * 0.45 + Math.min(st.combo, 60) / 60 * 0.2) : Math.min(1, progress * 0.6 + Math.min(st.combo, 40) / 40 * 0.2);
+        const ar = recordRun(ADAPT_KEY, { win, perf, progress: win ? 1 : progress });
+        setAdapt(ar); setAdaptLv(ar.level);
         let books: Book[] = [];
         {
           // Menang: 3-4 buku. Kalah: tetap dapat 1 buku hiburan.
@@ -86,7 +96,7 @@ export default function App() {
         setResult({ win, st, books });
         setScreen("end");
       },
-    });
+    }, loadAdaptive(ADAPT_KEY));
     setHud(g.hud());
     setScreen("play");
   }, [mode]);
@@ -158,9 +168,11 @@ export default function App() {
       {screen === "menu" && !vault && (
         <div className="menu">
           <div className="menu-top">
+            <span className="gh-badge"><i />SEMUAIDE GITHUB</span>
             <span className="kicker"><i /> ARENA ATAP NEO-TOKYO</span>
             <h1 className="logo"><span>NEO-TOKYO</span><b>SURVIVOR</b></h1>
             <p className="tagline">Bertahan, tingkatkan senjata, buka buku legendaris!</p>
+            <span className="adapt-chip" title="Tingkat kesulitan menyesuaikan kemampuanmu"><i />Tingkat Adaptif {adaptLv}/10</span>
           </div>
           <button className="icon-btn mute-menu" aria-label="Suara" onClick={toggleMute}><Icon n={muted ? "mute" : "sound"} /></button>
           <div className="dock" style={{ ["--m" as string]: M.color }}>
@@ -246,7 +258,7 @@ export default function App() {
               </div>
               <small className="end-k">{result.st.mode === "boss" ? "MEGA CYBER-GOLEM TUMBANG!" : "KAMU BERHASIL BERTAHAN!"}</small>
               <h2 className="end-t">KAPSUL DATA TERBUKA</h2>
-              <p className="end-s">{result.books.length ? `${result.books.length} buku best seller baru masuk ke Neo-Archive` : "Semua 36 buku sudah kamu koleksi!"}</p>
+              <p className="end-s">{result.books.length ? `${result.books.length} buku best seller baru masuk ke Neo-Archive` : "Semua " + BOOKS.length + " buku sudah kamu koleksi!"}</p>
               <div className="reveal">
                 {result.books.map((b, i) => <div key={b.id} style={{ animationDelay: 500 + i * 160 + "ms" }}><Cover b={b} /></div>)}
               </div>
@@ -255,7 +267,7 @@ export default function App() {
             <>
               <small className="end-k">SINYAL TERPUTUS</small>
               <h2 className="end-t">KAMU TUMBANG</h2>
-              <p className="end-s">{result.books.length ? "Hadiah hiburan: 1 buku baru terbuka untukmu!" : "Semua 36 buku sudah kamu koleksi!"}</p>
+              <p className="end-s">{result.books.length ? "Hadiah hiburan: 1 buku baru terbuka untukmu!" : "Semua " + BOOKS.length + " buku sudah kamu koleksi!"}</p>
               {result.books.length > 0 && (
                 <div className="consolation">
                   {result.books.map((b) => (
@@ -272,6 +284,13 @@ export default function App() {
                 </div>
               )}
             </>
+          )}
+          {adapt && (
+            <div className={"adapt-note " + adapt.dir} role="status">
+              <b>{adapt.dir === "up" ? "▲ " : adapt.dir === "down" ? "♥ " : "✦ "}{adapt.title}</b>
+              <span>{adapt.sub}</span>
+              <small>Tingkat Adaptif {adapt.level}/10</small>
+            </div>
           )}
           <div className="end-stats">
             <div><b>{result.st.kills}</b><small>Musuh</small></div>
