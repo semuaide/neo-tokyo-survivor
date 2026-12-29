@@ -119,8 +119,12 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .end-t { margin: 6px 0; font: 900 24px Orbitron; color: #fff; text-shadow: 0 0 14px var(--gd); }
 .lose .end-t { text-shadow: 0 0 14px #ff2a4a; }
 .end-s { margin: 0 0 14px; font-weight: 600; color: #e6e8ff; font-size: 14px; }
-.reveal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: 100%; max-width: 420px; }
-.reveal > div { animation: flip .5s both; }
+.reveal { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: start; gap: 8px; width: 100%; max-width: 420px; margin-bottom: 8px; flex-shrink: 0; }
+.reveal > div { animation: flip .5s both; min-width: 0; width: 100%; }
+.reveal .book-card { width: 100%; min-width: 0; }
+.reveal .cover { width: 100%; aspect-ratio: 5/7; flex: none; }
+.reveal .cover-cap b { overflow-wrap: anywhere; }
+.end.win { overflow-y: auto; justify-content: safe center; }
 .end-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; width: 100%; max-width: 420px; margin: 16px 0; }
 .end-stats div { padding: 8px 2px; border-radius: 10px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12); }
 .end-stats b { display: block; font: 800 15px Orbitron; color: #fff; }
